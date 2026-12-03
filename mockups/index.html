@@ -6,19 +6,22 @@
 <title>Chính Phạm Store - Bản vẽ giao diện</title>
 <link rel="stylesheet" href="assets/styles.css">
 <style>
-  .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 60px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px var(--gutter) 80px; }
+  .wrap > h1 { font-size: var(--fs-display); letter-spacing: -.035em; line-height: 1.1; max-width: 18ch; }
+  .wrap > p { max-width: 70ch; font-size: 1.05rem; }
+  .cols h2 { margin: 32px 0 14px; }
   .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-  .list a { display: flex; justify-content: space-between; gap: 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--text); }
-  .list a:hover { border-color: var(--primary); text-decoration: none; }
-  .list small { color: var(--muted); }
-  @media (min-width: 800px) { .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } }
+  .list a { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 56px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 12px 18px; color: var(--text); font-weight: 500; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease); }
+  .list a:hover { border-color: var(--line-chip); box-shadow: var(--shadow); text-decoration: none; color: var(--text); transform: translateY(-1px); }
+  .list small { color: var(--muted); font-weight: 600; font-size: .75rem; background: var(--surface-2); padding: 2px 8px; border-radius: var(--radius-xs); white-space: nowrap; }
+  @media (min-width: 800px) { .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Chính Phạm Store - Bản vẽ giao diện</h1>
   <p class="muted">HTML tĩnh để duyệt giao diện trước khi viết bản Angular. Dữ liệu là dữ liệu mẫu, các nút chưa có chức năng thật. Vẽ cho cả 3 giai đoạn, ghi chú giai đoạn ở màn hình tương ứng. Thử thu nhỏ trình duyệt hoặc mở bằng điện thoại để xem bản mobile.</p>
-  <div class="notice warn small" style="margin-bottom:16px">Tên cửa hàng, màu sắc, logo là tạm. Đổi màu và tên ở đầu file <strong>assets/styles.css</strong> (biến <code>--primary</code>, <code>--accent</code>) và <strong>assets/shared.js</strong>.</div>
+  <div class="notice warn small" style="margin:20px 0 8px">Tên cửa hàng, màu sắc, logo là tạm. Đổi màu và tên ở đầu file <strong>assets/styles.css</strong> (biến <code>--primary</code>, <code>--accent</code>) và <strong>assets/shared.js</strong>.</div>
 
   <div class="cols">
     <section>

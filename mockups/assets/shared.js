@@ -81,9 +81,9 @@
   if (cf) {
     cf.outerHTML =
       '<footer class="c-footer"><div class="in">' +
-      '<div><strong>' + STORE + '</strong><br>Địa chỉ cửa hàng: (điền sau)<br>Hotline: (điền sau)<br>Giờ làm việc: (điền sau)</div>' +
-      '<div><strong>Hỗ trợ</strong><br><a href="track-order.html">Tra cứu đơn hàng</a><br><a href="privacy.html">Chính sách bảo mật</a></div>' +
-      '<div><strong>Tài khoản</strong><br><a href="login.html">Đăng nhập</a><br><a href="register.html">Đăng ký</a></div>' +
+      '<div><strong>' + STORE + '</strong><ul><li>Địa chỉ cửa hàng: (điền sau)</li><li>Hotline: (điền sau)</li><li>Giờ làm việc: (điền sau)</li></ul></div>' +
+      '<div><strong>Hỗ trợ</strong><ul><li><a href="track-order.html">Tra cứu đơn hàng</a></li><li><a href="privacy.html">Chính sách bảo mật</a></li></ul></div>' +
+      '<div><strong>Tài khoản</strong><ul><li><a href="login.html">Đăng nhập</a></li><li><a href="register.html">Đăng ký</a></li></ul></div>' +
       '</div></footer>' +
       '<nav class="bottom-nav" aria-label="Điều hướng chính">' +
       '<a class="' + on("home") + '" href="home.html"' + cur("home") + '>' + ic("home") + 'Trang chủ</a>' +
