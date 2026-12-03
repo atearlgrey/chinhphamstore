@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Bản vẽ giao diện</title>
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 60px; }
+  .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .list a { display: flex; justify-content: space-between; gap: 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--text); }
+  .list a:hover { border-color: var(--primary); text-decoration: none; }
+  .list small { color: var(--muted); }
+  @media (min-width: 800px) { .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Chính Phạm Store - Bản vẽ giao diện</h1>
+  <p class="muted">HTML tĩnh để duyệt giao diện trước khi viết bản Angular. Dữ liệu là dữ liệu mẫu, các nút chưa có chức năng thật. Vẽ cho cả 3 giai đoạn, ghi chú giai đoạn ở màn hình tương ứng. Thử thu nhỏ trình duyệt hoặc mở bằng điện thoại để xem bản mobile.</p>
+  <div class="notice warn small" style="margin-bottom:16px">Tên cửa hàng, màu sắc, logo là tạm. Đổi màu và tên ở đầu file <strong>assets/styles.css</strong> (biến <code>--primary</code>, <code>--accent</code>) và <strong>assets/shared.js</strong>.</div>
+
+  <div class="cols">
+    <section>
+      <h2>Khách hàng (mobile first)</h2>
+      <ul class="list">
+        <li><a href="customer/home.html">Trang chủ <small>GĐ1</small></a></li>
+        <li><a href="customer/products.html">Danh sách sản phẩm, lọc <small>GĐ1</small></a></li>
+        <li><a href="customer/product-detail.html">Chi tiết sản phẩm: biến thể, gói, cân, set <small>GĐ1</small></a></li>
+        <li><a href="customer/cart.html">Giỏ hàng <small>GĐ1</small></a></li>
+        <li><a href="customer/checkout.html">Đặt hàng (có/không tài khoản) <small>GĐ1</small></a></li>
+        <li><a href="customer/order-success.html">Đặt hàng thành công <small>GĐ1</small></a></li>
+        <li><a href="customer/track-order.html">Tra cứu đơn hàng <small>GĐ1</small></a></li>
+        <li><a href="customer/register.html">Đăng ký và OTP <small>GĐ2</small></a></li>
+        <li><a href="customer/login.html">Đăng nhập, quên mật khẩu <small>GĐ2</small></a></li>
+        <li><a href="customer/pay-qr.html">Thanh toán chuyển khoản QR <small>GĐ2</small></a></li>
+        <li><a href="customer/account.html">Tài khoản: đơn, điểm, địa chỉ <small>GĐ2-3</small></a></li>
+        <li><a href="customer/privacy.html">Chính sách bảo mật (khung) <small>GĐ1</small></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Quản trị</h2>
+      <ul class="list">
+        <li><a href="admin/login.html">Đăng nhập, chọn nhanh vai trò <small>GĐ1</small></a></li>
+        <li><a href="admin/dashboard.html">Tổng quan <small>GĐ1</small></a></li>
+        <li><a href="admin/orders.html">Danh sách đơn hàng <small>GĐ1</small></a></li>
+        <li><a href="admin/order-detail.html">Chi tiết đơn: xác nhận, soạn, cân, giao <small>GĐ1</small></a></li>
+        <li><a href="admin/products.html">Sản phẩm <small>GĐ1</small></a></li>
+        <li><a href="admin/product-form.html">Thêm/sửa sản phẩm <small>GĐ1</small></a></li>
+        <li><a href="admin/sets.html">Set hàng <small>GĐ1</small></a></li>
+        <li><a href="admin/suppliers.html">Nhà cung cấp <small>GĐ1</small></a></li>
+        <li><a href="admin/receive-stock.html">Nhập kho (lô hàng) <small>GĐ1</small></a></li>
+        <li><a href="admin/inventory.html">Tồn kho và hạn dùng <small>GĐ1</small></a></li>
+        <li><a href="admin/shipping-zones.html">Phí giao hàng theo vùng <small>GĐ1</small></a></li>
+        <li><a href="admin/customers.html">Khách hàng và điểm <small>GĐ1, GĐ3</small></a></li>
+        <li><a href="admin/reports.html">Doanh thu và lợi nhuận <small>GĐ3</small></a></li>
+        <li><a href="admin/staff.html">Nhân viên và phân quyền <small>GĐ1</small></a></li>
+      </ul>
+    </section>
+  </div>
+</div>
+</body>
+</html>

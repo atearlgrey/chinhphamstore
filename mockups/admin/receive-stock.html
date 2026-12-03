@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Nhập kho</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="receive" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Nhập kho (tạo lô hàng)</h1><div class="row"><a class="btn ghost" href="inventory.html">Hủy</a><a class="btn" href="inventory.html">Lưu phiếu nhập</a></div></div>
+
+  <div class="card">
+    <h3>Phiếu nhập</h3>
+    <div class="grid3">
+      <div class="field"><label>Nhà cung cấp</label><select><option>Nông trại Xanh</option><option>Công ty Nước Việt</option><option>Lò mổ An Phát</option><option>Xưởng may Thành Công</option></select></div>
+      <div class="field"><label>Ngày nhập</label><input type="date" value="2024-12-03"></div>
+      <div class="field"><label>Số chứng từ (không bắt buộc)</label><input type="text" placeholder="Số hóa đơn nhà cung cấp"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row between"><h3 style="margin:0">Hàng nhập</h3><button class="btn ghost sm">Thêm dòng</button></div>
+    <div class="table-wrap" style="margin-top:8px"><table>
+      <thead><tr><th>Sản phẩm / biến thể</th><th>Số lượng</th><th>Giá vốn / đơn vị (đ)</th><th>Hạn dùng</th><th>Mã lô</th></tr></thead>
+      <tbody>
+        <tr><td><select style="min-width:220px"><option>Cà chua bi hữu cơ</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="40" style="width:90px"><span>kg</span></div></td><td><input type="number" value="47000" style="width:110px"></td><td><input type="date" value="2024-12-12"></td><td><input type="text" value="0134" style="width:80px"></td></tr>
+        <tr><td><select style="min-width:220px"><option>Áo thun cotton nam, Trắng M</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="30" style="width:90px"><span>cái</span></div></td><td><input type="number" value="85000" style="width:110px"></td><td class="muted small">Không có hạn dùng</td><td><input type="text" value="0135" style="width:80px"></td></tr>
+        <tr><td><select style="min-width:220px"><option>Nước khoáng 500ml</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="10" style="width:90px"><span>thùng 24 (= 240 chai)</span></div></td><td><input type="number" value="4200" style="width:110px"><div class="hint">Giá vốn tính theo chai</div></td><td><input type="date" value="2025-04-01"></td><td><input type="text" value="0136" style="width:80px"></td></tr>
+      </tbody></table></div>
+    <div class="hint">Mỗi dòng tạo một lô riêng. Sản phẩm có hạn dùng bắt buộc nhập hạn dùng. Giá vốn của lô quyết định lợi nhuận khi bán hàng từ lô này.</div>
+    <div class="sum-row total admin-only"><span>Tổng giá trị phiếu nhập</span><span>4.375.000đ</span></div>
+    <div class="hint staff-note hidden">Nhân viên bán hàng nhập được giá vốn khi nhập kho, nhưng không xem được giá vốn sau khi lưu. (Cần chủ cửa hàng xác nhận.)</div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

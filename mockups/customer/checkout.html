@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Đặt hàng</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="cart">
+<div id="c-header"></div>
+<main class="c-main">
+  <div class="crumbs"><a href="cart.html">Giỏ hàng</a> / Đặt hàng</div>
+  <h1>Đặt hàng</h1>
+
+  <div class="notice warn small" style="margin-bottom:12px">
+    Chỉ có trong bản vẽ: xem hai trạng thái của trang.
+    <div class="chips" style="margin-top:8px"><span class="chip on" data-pick="mode" id="m-guest">Khách chưa đăng nhập</span><span class="chip" data-pick="mode" id="m-acc">Đã đăng nhập</span></div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="card" id="loginHint">
+        <div class="row"><div class="grow"><strong>Bạn có tài khoản?</strong><div class="muted small">Đăng nhập để dùng điểm tích lũy và xem lại đơn hàng. Hoặc cứ đặt hàng bên dưới, không cần đăng ký.</div></div><a class="btn ghost sm" href="login.html">Đăng nhập</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Thông tin nhận hàng</h3>
+        <div class="field"><label for="n">Họ và tên</label><input id="n" type="text" placeholder="Nguyễn Văn A"></div>
+        <div class="field"><label for="p">Số điện thoại</label><input id="p" type="tel" placeholder="09xx xxx xxx"><div class="hint">Cửa hàng sẽ gọi số này để xác nhận đơn trước khi giao.</div></div>
+        <div class="grid2">
+          <div class="field"><label for="d">Quận/Huyện</label><select id="d"><option>Chọn quận/huyện</option><option>Quận 1</option><option>Quận 3</option><option>Quận Bình Thạnh</option><option>Thành phố Thủ Đức</option></select></div>
+          <div class="field"><label for="w">Phường/Xã</label><select id="w"><option>Chọn phường/xã</option></select></div>
+        </div>
+        <div class="field"><label for="a">Địa chỉ chi tiết</label><input id="a" type="text" placeholder="Số nhà, tên đường"></div>
+        <div class="field"><label for="note">Ghi chú (không bắt buộc)</label><textarea id="note" placeholder="Ví dụ: gọi trước khi giao"></textarea></div>
+      </div>
+
+      <div class="card">
+        <h3>Phương thức thanh toán</h3>
+        <label class="opt on" data-pick="pay"><input type="radio" name="pay" checked><span class="grow"><strong>Thanh toán khi nhận hàng (COD)</strong><br><span class="muted small">Trả tiền mặt cho người giao. Đơn có hàng cân sẽ tính theo số cân thực tế.</span></span></label>
+        <label class="opt" data-pick="pay"><input type="radio" name="pay"><span class="grow"><strong>Chuyển khoản online (QR)</strong> <span class="badge blue">Giai đoạn 2</span><br><span class="muted small">Quét mã QR để chuyển khoản. Đơn có hàng cân: cửa hàng gửi mã QR đúng số tiền sau khi cân.</span></span></label>
+      </div>
+
+      <div class="card" id="pointBox" style="display:none">
+        <h3>Dùng điểm tích lũy <span class="badge yellow">Giai đoạn 3</span></h3>
+        <div class="row between"><span>Bạn có <strong>1.250 điểm</strong> (tương đương 1.250.000đ)</span></div>
+        <label class="check" style="margin-top:8px"><input type="checkbox"> Dùng 200 điểm, giảm 200.000đ (tối đa 50% giá trị đơn)</label>
+      </div>
+
+      <div class="card">
+        <label class="check"><input type="checkbox"><span>Tôi đồng ý để Chính Phạm Store lưu và sử dụng họ tên, số điện thoại, địa chỉ của tôi để xử lý đơn hàng và liên hệ giao hàng. Xem <a href="privacy.html">Chính sách bảo mật</a>.</span></label>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h3>Đơn hàng của bạn</h3>
+        <div class="cart-line"><div class="ph sm g4">Áo</div><div class="grow small">Áo thun cotton, Trắng M<br><span class="muted">x2</span></div><span class="small">318.000đ</span></div>
+        <div class="cart-line"><div class="ph sm g1">Cà</div><div class="grow small">Cà chua bi hữu cơ <span class="badge green">cân</span><br><span class="muted">dự kiến 1 kg</span></div><span class="small">~68.000đ</span></div>
+        <div class="cart-line"><div class="ph sm g3">Nư</div><div class="grow small">Nước khoáng, lốc 6<br><span class="muted">x1</span></div><span class="small">35.000đ</span></div>
+        <div class="sum-row"><span>Tạm tính hàng</span><span>421.000đ</span></div>
+        <div class="sum-row"><span>Phí giao hàng (Quận 1)</span><span>20.000đ</span></div>
+        <div class="sum-row total"><span>Tổng tạm tính</span><span class="price">441.000đ</span></div>
+        <div class="hint">Tổng tiền cuối cùng chốt sau khi cân hàng.</div>
+        <a class="btn accent block" style="margin-top:12px" href="order-success.html">Đặt hàng</a>
+        <div class="hint center">Đặt xong, cửa hàng sẽ gọi xác nhận trước khi chuẩn bị hàng.</div>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+<script>
+document.getElementById("m-guest").onclick=function(){document.getElementById("loginHint").style.display="";document.getElementById("pointBox").style.display="none"};
+document.getElementById("m-acc").onclick=function(){document.getElementById("loginHint").style.display="none";document.getElementById("pointBox").style.display=""};
+</script>
+</body>
+</html>

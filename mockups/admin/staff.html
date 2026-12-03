@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Nhân viên</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="staff" data-root=".." data-admin-page>
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Nhân viên</h1><button class="btn">Thêm nhân viên</button></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Họ tên</th><th>Tên đăng nhập</th><th>Vai trò</th><th>Đăng nhập gần nhất</th><th>Trạng thái</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Chính Phạm</td><td>chinh</td><td><span class="badge blue">Quản trị viên</span></td><td>Hôm nay 08:02</td><td><span class="badge green">Hoạt động</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td>Lan</td><td>lan</td><td><span class="badge green">Nhân viên bán hàng</span></td><td>Hôm nay 08:30</td><td><span class="badge green">Hoạt động</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td>Minh</td><td>minh</td><td><span class="badge green">Nhân viên bán hàng</span></td><td>02/12 17:45</td><td><span class="badge green">Hoạt động</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td>Tú</td><td>tu</td><td><span class="badge green">Nhân viên bán hàng</span></td><td>15/11</td><td><span class="badge">Đã khóa</span></td><td><a href="#">Sửa</a></td></tr>
+    </tbody></table></div>
+
+  <div class="card" style="margin-top:14px">
+    <h3>Phân quyền theo vai trò</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Chức năng</th><th>Quản trị viên</th><th>Nhân viên bán hàng</th></tr></thead>
+      <tbody>
+        <tr><td>Xử lý đơn: xác nhận, soạn, cân, cập nhật giao hàng</td><td>Có</td><td>Có</td></tr>
+        <tr><td>Sản phẩm, set hàng, nhà cung cấp, nhập kho</td><td>Có</td><td>Có</td></tr>
+        <tr><td>Xem giá vốn, lợi nhuận, báo cáo doanh thu</td><td>Có</td><td>Không</td></tr>
+        <tr><td>Điều chỉnh điểm của khách</td><td>Có</td><td>Không</td></tr>
+        <tr><td>Quản lý nhân viên, phí giao hàng, cài đặt tích điểm</td><td>Có</td><td>Không</td></tr>
+        <tr><td>Hủy hàng hết hạn</td><td>Có</td><td>Không</td></tr>
+      </tbody></table></div>
+    <div class="hint">Bảng này là đề xuất để chủ cửa hàng duyệt. Một số dòng (phí giao hàng, hủy hàng) cần xác nhận lại.</div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

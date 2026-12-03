@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Phí giao hàng</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="shipping" data-root=".." data-admin-page>
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Phí giao hàng theo vùng</h1><button class="btn">Thêm vùng</button></div>
+  <div class="notice small" style="margin-bottom:12px">Phí cố định theo quận/huyện, miễn phí khi đơn đạt mức tối thiểu. Phí không đổi theo số cân của hàng cân. Khu vực không có trong danh sách thì khách không đặt được.</div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Vùng</th><th>Quận/huyện</th><th class="num">Phí giao</th><th class="num">Miễn phí từ</th><th>Trạng thái</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><strong>Nội thành 1</strong></td><td>Quận 1, Quận 3</td><td class="num"><input type="number" value="20000" style="width:110px"></td><td class="num"><input type="number" value="500000" style="width:120px"></td><td><span class="badge green">Đang giao</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td><strong>Nội thành 2</strong></td><td>Bình Thạnh, Phú Nhuận, Quận 10</td><td class="num"><input type="number" value="25000" style="width:110px"></td><td class="num"><input type="number" value="500000" style="width:120px"></td><td><span class="badge green">Đang giao</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td><strong>Vùng ven</strong></td><td>TP. Thủ Đức</td><td class="num"><input type="number" value="30000" style="width:110px"></td><td class="num"><input type="number" value="700000" style="width:120px"></td><td><span class="badge green">Đang giao</span></td><td><a href="#">Sửa</a></td></tr>
+      <tr><td><strong>Quận 12</strong></td><td>Quận 12</td><td class="num">-</td><td class="num">-</td><td><span class="badge">Chưa giao</span></td><td><a href="#">Sửa</a></td></tr>
+    </tbody></table></div>
+  <div class="row" style="margin-top:12px"><button class="btn">Lưu thay đổi</button></div>
+  <div class="card" style="margin-top:14px">
+    <h3>Ngưỡng lệch cân phải gọi khách</h3>
+    <div class="row"><input type="number" value="10" style="width:90px"><span>% (đơn nào có hàng cân lệch quá mức này thì phải gọi khách đồng ý trước khi giao)</span></div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

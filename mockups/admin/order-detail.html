@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Chi tiết đơn hàng</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="orders" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="crumbs"><a href="orders.html">Đơn hàng</a> / CP-241203-0006</div>
+  <div class="a-title"><div><h1>CP-241203-0006</h1><span class="muted small">Đặt lúc 10:15, 03/12/2024</span></div><span class="badge blue" id="stBadge" style="font-size:.9rem">Đang soạn hàng</span></div>
+
+  <div class="steps" style="margin-bottom:14px">
+    <div class="s done">Chờ xác nhận</div><div class="s done">Đã xác nhận</div><div class="s now">Đang soạn hàng</div><div class="s">Sẵn sàng giao</div><div class="s">Đang giao</div><div class="s">Hoàn tất</div>
+  </div>
+
+  <div class="notice warn small" style="margin-bottom:12px">
+    Chỉ có trong bản vẽ: chọn trạng thái đơn để xem khu thao tác tương ứng.
+    <div class="chips" style="margin-top:8px"><span class="chip" data-pick="s" data-s="confirm">Chờ xác nhận</span><span class="chip on" data-pick="s" data-s="pick">Đang soạn hàng</span><span class="chip" data-pick="s" data-s="ship">Sẵn sàng giao, đang giao</span></div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <!-- Thao tác theo trạng thái -->
+      <div class="card" data-box="confirm" hidden>
+        <h3>Xác nhận đơn</h3>
+        <p class="small muted">Gọi khách theo số bên phải để xác nhận hàng, địa chỉ và giờ giao. Khi bấm xác nhận, hàng được giữ chỗ trong kho.</p>
+        <div class="notice danger small">Giữ chỗ không đủ: <strong>Cá hồi phi lê</strong> chỉ còn 0,6 kg, khách đặt 1 kg. Hãy báo khách hoặc sửa số lượng.</div>
+        <div class="row wrap" style="margin-top:10px"><button class="btn">Đã gọi, xác nhận đơn</button><button class="btn danger">Hủy đơn</button></div>
+        <div class="field" style="margin-top:10px"><label>Ghi chú cuộc gọi</label><textarea placeholder="Ví dụ: khách đổi địa chỉ giao"></textarea></div>
+      </div>
+
+      <div class="card" data-box="pick">
+        <h3>Soạn hàng và cân</h3>
+        <p class="small muted">Nhập số cân thực tế cho hàng cân. Hệ thống đề xuất lô gần hết hạn nhất để xuất trước. Trừ kho hẳn khi bấm "Soạn xong".</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Sản phẩm</th><th>Đặt</th><th>Lô xuất</th><th>Cân thực tế</th><th class="num">Thành tiền</th></tr></thead>
+          <tbody>
+            <tr><td>Cà chua bi hữu cơ <span class="badge green">cân</span><div class="muted small">68.000đ/kg</div></td><td>1 kg</td><td><select style="min-width:150px"><option>Lô 0128, HSD 06/12</option><option>Lô 0133, HSD 12/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="1.08" step="0.01" style="width:90px"><span>kg</span></div><span class="badge yellow">+8%</span></td><td class="num">73.440đ</td></tr>
+            <tr><td>Thịt ba chỉ heo <span class="badge green">cân</span><div class="muted small">135.000đ/kg</div></td><td>0,5 kg</td><td><select style="min-width:150px"><option>Lô 0131, HSD 05/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="0.62" step="0.01" style="width:90px"><span>kg</span></div><span class="badge red">+24%</span></td><td class="num">83.700đ</td></tr>
+            <tr><td>Nước khoáng 500ml, lốc 6</td><td>x2</td><td><select style="min-width:150px"><option>Lô 0120, HSD 03/2025</option></select></td><td class="muted">Không cân</td><td class="num">70.000đ</td></tr>
+          </tbody></table></div>
+        <div class="notice danger small" style="margin-top:10px"><strong>Thịt ba chỉ lệch +24% (trên 10%).</strong> Cần gọi khách đồng ý trước khi chuyển sang "Sẵn sàng giao".
+          <label class="check" style="margin-top:6px"><input type="checkbox"> Đã gọi khách, khách đồng ý số tiền mới</label></div>
+        <div class="row wrap" style="margin-top:10px"><button class="btn">Soạn xong, sẵn sàng giao</button><button class="btn ghost">Lưu tạm</button></div>
+      </div>
+
+      <div class="card" data-box="ship" hidden>
+        <h3>Giao hàng</h3>
+        <p class="small muted">Cập nhật trạng thái giao hàng. Cửa hàng chưa kết nối hãng vận chuyển nên nhập tay tên người giao và mã vận đơn (nếu có).</p>
+        <div class="grid2">
+          <div class="field"><label>Người giao</label><input type="text" value="Anh Hùng"></div>
+          <div class="field"><label>Mã vận đơn (nếu có)</label><input type="text" value="HUNG-0312"></div>
+        </div>
+        <div class="row wrap"><button class="btn">Bắt đầu giao</button><button class="btn">Đã giao, thu tiền COD</button><button class="btn danger">Giao thất bại</button></div>
+        <div class="hint">Giao thất bại: chọn lý do, hàng được trả về kho (cân thực tế giữ nguyên, lô cũ).</div>
+        <div class="field" style="margin-top:8px"><label>Lý do (khi giao thất bại)</label><select><option>Khách không nhận</option><option>Không liên lạc được</option><option>Sai địa chỉ</option><option>Khác</option></select></div>
+      </div>
+
+      <div class="card">
+        <h3>Sản phẩm trong đơn</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Sản phẩm</th><th class="num">SL</th><th class="num">Đơn giá</th><th class="num">Thành tiền</th><th class="num admin-only">Giá vốn</th></tr></thead>
+          <tbody>
+            <tr><td>Cà chua bi hữu cơ</td><td class="num">1,08 kg</td><td class="num">68.000đ</td><td class="num">73.440đ</td><td class="num admin-only">50.000đ</td></tr>
+            <tr><td>Thịt ba chỉ heo</td><td class="num">0,62 kg</td><td class="num">135.000đ</td><td class="num">83.700đ</td><td class="num admin-only">62.000đ</td></tr>
+            <tr><td>Nước khoáng 500ml, lốc 6</td><td class="num">2</td><td class="num">35.000đ</td><td class="num">70.000đ</td><td class="num admin-only">52.000đ</td></tr>
+            <tr><td>Phí giao hàng (Thủ Đức)</td><td class="num"></td><td class="num"></td><td class="num">30.000đ</td><td class="num admin-only"></td></tr>
+          </tbody></table></div>
+        <div class="sum-row total"><span>Tổng cộng (COD)</span><span class="price">257.140đ</span></div>
+        <div class="sum-row admin-only"><span class="muted">Lợi nhuận gộp ước tính (theo giá vốn lô đã xuất)</span><strong class="up">63.140đ</strong></div>
+        <div class="hint staff-note hidden">Giá vốn và lợi nhuận chỉ Quản trị viên xem.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h3>Khách hàng</h3>
+        <div><strong>(Không đặt tên)</strong> <span class="badge">Không tài khoản</span></div>
+        <div class="row" style="margin:6px 0"><span class="muted">0903 456 789</span></div>
+        <a class="btn accent block" href="#">Gọi 0903 456 789</a>
+        <div class="muted small" style="margin-top:8px">Điểm sẽ tích cho số điện thoại này khi đơn hoàn tất, dùng được sau khi khách tạo tài khoản.</div>
+      </div>
+      <div class="card">
+        <h3>Giao đến</h3>
+        <div>98 Võ Văn Ngân, Phường Linh Chiểu, TP. Thủ Đức</div>
+        <div class="muted small">Ghi chú khách: gọi trước khi giao.</div>
+        <div class="small" style="margin-top:6px">Phí vùng Thủ Đức: 30.000đ</div>
+      </div>
+      <div class="card">
+        <h3>Thanh toán</h3>
+        <div class="row between"><span>COD</span><span class="badge yellow">Chưa thu</span></div>
+      </div>
+      <div class="card">
+        <h3>Lịch sử đơn</h3>
+        <ul class="tl" style="margin-top:8px">
+          <li class="now"><div class="t">Đang soạn hàng</div><div class="d">14:20, Nhân viên: Lan</div></li>
+          <li class="done"><div class="t">Đã xác nhận (giữ chỗ hàng)</div><div class="d">11:05, Nhân viên: Lan</div></li>
+          <li class="done"><div class="t">Khách đặt đơn</div><div class="d">10:15</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+<script>
+document.querySelectorAll("[data-s]").forEach(function(c){c.addEventListener("click",function(){
+  var s=c.getAttribute("data-s");
+  document.querySelectorAll("[data-box]").forEach(function(b){b.hidden=b.getAttribute("data-box")!==s});
+});});
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Đăng ký</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="account">
+<div id="c-header"></div>
+<main class="c-main" style="max-width:440px">
+  <h1>Đăng ký tài khoản</h1>
+
+  <div class="notice warn small" style="margin-bottom:12px">
+    Chỉ có trong bản vẽ: xem 2 bước.
+    <div class="chips" style="margin-top:8px"><span class="chip on" data-pick="st" id="s1">Bước 1: Nhập thông tin</span><span class="chip" data-pick="st" id="s2">Bước 2: Nhập mã OTP</span></div>
+  </div>
+
+  <div class="card" id="step1">
+    <div class="field"><label for="n">Họ và tên</label><input id="n" type="text" placeholder="Nguyễn Văn A"></div>
+    <div class="field"><label for="p">Số điện thoại</label><input id="p" type="tel" placeholder="09xx xxx xxx"><div class="hint">Mã xác thực (OTP) sẽ gửi qua Zalo, nếu không được sẽ gửi SMS.</div></div>
+    <div class="field"><label for="pw">Mật khẩu</label><input id="pw" type="password" placeholder="Ít nhất 8 ký tự"></div>
+    <div class="field"><label for="pw2">Nhập lại mật khẩu</label><input id="pw2" type="password"></div>
+    <label class="check"><input type="checkbox"><span>Tôi đồng ý cho cửa hàng lưu và dùng thông tin của tôi theo <a href="privacy.html">Chính sách bảo mật</a>.</span></label>
+    <button class="btn block" style="margin-top:14px">Gửi mã OTP</button>
+    <div class="hint center" style="margin-top:10px">Nếu số này từng mua hàng, các đơn cũ sẽ được gộp vào tài khoản sau khi xác thực.</div>
+  </div>
+
+  <div class="card hidden" id="step2">
+    <p>Nhập mã 6 số vừa gửi tới <strong>09xx xxx 678</strong> qua Zalo.</p>
+    <div class="otp" style="margin:14px 0"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 1"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 2"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 3"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 4"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 5"><input type="text" maxlength="1" inputmode="numeric" aria-label="Chữ số 6"></div>
+    <div class="center muted small">Mã hết hạn sau 04:32</div>
+    <a class="btn block" style="margin-top:14px" href="account.html">Xác nhận và tạo tài khoản</a>
+    <div class="row" style="justify-content:space-between;margin-top:10px"><button class="btn ghost sm" disabled>Gửi lại mã (sau 45 giây)</button><button class="btn ghost sm">Nhận qua SMS</button></div>
+    <div class="notice small" style="margin-top:12px">Giới hạn số lần nhập sai và số lần gửi lại. Quá giới hạn phải chờ rồi thử lại.</div>
+  </div>
+
+  <p class="center small" style="margin-top:14px">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+<script>
+document.getElementById("s1").onclick=function(){step1.classList.remove("hidden");step2.classList.add("hidden")};
+document.getElementById("s2").onclick=function(){step2.classList.remove("hidden");step1.classList.add("hidden")};
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Thêm/sửa sản phẩm</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="products" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="crumbs"><a href="products.html">Sản phẩm</a> / Thêm sản phẩm</div>
+  <div class="a-title"><h1>Thêm sản phẩm</h1><div class="row"><a class="btn ghost" href="products.html">Hủy</a><a class="btn" href="products.html">Lưu</a></div></div>
+
+  <div class="card">
+    <h3>Thông tin chung</h3>
+    <div class="grid2">
+      <div class="field"><label>Tên sản phẩm</label><input type="text" value="Áo thun cotton nam cổ tròn"></div>
+      <div class="field"><label>Mã sản phẩm</label><input type="text" value="AT-001"></div>
+      <div class="field"><label>Danh mục</label><select><option>Quần áo</option><option>Rau củ</option><option>Thịt cá</option><option>Đồ khô</option><option>Giày dép</option></select></div>
+      <div class="field"><label>Trạng thái</label><select><option>Đang bán</option><option>Ẩn</option></select></div>
+    </div>
+    <div class="field"><label>Mô tả</label><textarea>Chất liệu cotton 100%, thoáng mát.</textarea></div>
+    <div class="field"><label>Hình ảnh</label>
+      <div class="row wrap"><div class="ph md g4">Áo</div><div class="ph md g2">Áo</div><div style="width:72px;height:72px;border:2px dashed #cfd4dc;border-radius:10px;display:grid;place-items:center;color:var(--muted)">+</div></div>
+      <div class="hint">Ảnh đầu tiên là ảnh đại diện. Bản demo lưu ảnh nén nhỏ trong trình duyệt; bản thật lưu lên kho ảnh.</div></div>
+  </div>
+
+  <div class="card">
+    <h3>Đặc điểm sản phẩm</h3>
+    <p class="small muted">Bật những gì áp dụng cho sản phẩm này. Quần áo thường chỉ bật "Có biến thể". Rau củ thường bật "Hạn dùng" và "Bán theo cân".</p>
+    <label class="check" style="margin-bottom:10px"><input type="checkbox" id="tVar" checked><span><strong>Có biến thể (size, màu)</strong><br><span class="muted">Mỗi biến thể có mã SKU, giá và tồn kho riêng.</span></span></label>
+    <label class="check" style="margin-bottom:10px"><input type="checkbox" id="tExp"><span><strong>Có hạn dùng</strong><br><span class="muted">Nhập kho theo lô có hạn dùng, xuất lô sắp hết hạn trước, có cảnh báo hết hạn.</span></span></label>
+    <label class="check"><input type="checkbox" id="tWt"><span><strong>Bán theo cân</strong><br><span class="muted">Khách đặt khối lượng dự kiến, nhân viên cân thật khi soạn hàng, tính tiền theo số cân.</span></span></label>
+  </div>
+
+  <div class="card" id="boxVar">
+    <div class="row between"><h3 style="margin:0">Biến thể</h3><button class="btn ghost sm">Thêm biến thể</button></div>
+    <div class="grid2" style="margin:10px 0">
+      <div class="field"><label>Thuộc tính 1</label><input type="text" value="Màu sắc: Trắng, Đen, Xanh"></div>
+      <div class="field"><label>Thuộc tính 2</label><input type="text" value="Kích cỡ: S, M, L, XL"></div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Biến thể</th><th>Mã SKU</th><th class="num">Giá bán</th><th class="num">Tồn</th><th>Cảnh báo dưới</th></tr></thead>
+      <tbody>
+        <tr><td>Trắng, S</td><td>AT-001-TR-S</td><td><input type="number" value="159000" style="min-width:110px"></td><td class="num">8</td><td><input type="number" value="3" style="width:70px"></td></tr>
+        <tr><td>Trắng, M</td><td>AT-001-TR-M</td><td><input type="number" value="159000" style="min-width:110px"></td><td class="num">12</td><td><input type="number" value="3" style="width:70px"></td></tr>
+        <tr><td>Trắng, L</td><td>AT-001-TR-L</td><td><input type="number" value="159000" style="min-width:110px"></td><td class="num">9</td><td><input type="number" value="3" style="width:70px"></td></tr>
+        <tr><td>Đen, M</td><td>AT-001-DE-M</td><td><input type="number" value="169000" style="min-width:110px"></td><td class="num">15</td><td><input type="number" value="3" style="width:70px"></td></tr>
+      </tbody></table></div>
+    <div class="hint">Giá vốn không nhập ở đây. Giá vốn nằm ở từng lô khi nhập kho.</div>
+  </div>
+
+  <div class="card" id="boxPrice" hidden>
+    <h3>Giá bán</h3>
+    <div class="grid3">
+      <div class="field"><label id="priceLabel">Giá bán (đ)</label><input type="number" value="68000"></div>
+      <div class="field"><label>Giá gạch (hiển thị giảm giá, không bắt buộc)</label><input type="number" value="80000"></div>
+      <div class="field"><label>Cảnh báo tồn dưới</label><input type="number" value="5"></div>
+    </div>
+  </div>
+
+  <div class="card" id="boxWt" hidden>
+    <h3>Bán theo cân</h3>
+    <div class="grid3">
+      <div class="field"><label>Đơn vị</label><select><option>kg</option><option>gram</option></select></div>
+      <div class="field"><label>Khối lượng tối thiểu khi đặt</label><input type="number" value="0.5" step="0.1"></div>
+      <div class="field"><label>Bước tăng</label><input type="number" value="0.5" step="0.1"></div>
+    </div>
+    <div class="hint">Ngưỡng báo lệch cân để gọi khách: 10% (cài chung).</div>
+  </div>
+
+  <div class="card" id="boxExp" hidden>
+    <h3>Hạn dùng</h3>
+    <div class="grid2">
+      <div class="field"><label>Không bán khi còn dưới (ngày)</label><input type="number" value="2"><div class="hint">Lô còn ít hơn số ngày này sẽ không cho khách đặt.</div></div>
+      <div class="field"><label>Cảnh báo hết hạn trước (ngày)</label><input type="number" value="3"></div>
+    </div>
+  </div>
+
+  <div class="card" id="boxPack" hidden>
+    <div class="row between"><h3 style="margin:0">Gói hàng (cách đóng bán)</h3><button class="btn ghost sm">Thêm gói</button></div>
+    <p class="small muted">Cùng một sản phẩm bán theo nhiều cách đóng, mỗi cách một giá. Tồn kho dùng chung, tính theo đơn vị nhỏ nhất.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Tên gói</th><th class="num">Số đơn vị lẻ</th><th class="num">Giá bán</th></tr></thead>
+      <tbody>
+        <tr><td>Chai lẻ</td><td class="num">1</td><td><input type="number" value="6000" style="min-width:100px"></td></tr>
+        <tr><td>Lốc 6 chai</td><td class="num">6</td><td><input type="number" value="35000" style="min-width:100px"></td></tr>
+        <tr><td>Thùng 24 chai</td><td class="num">24</td><td><input type="number" value="132000" style="min-width:100px"></td></tr>
+      </tbody></table></div>
+  </div>
+  <div class="row" style="margin:12px 0"><span class="muted small">Gói hàng áp dụng với sản phẩm không bán theo cân.</span><label class="check" style="margin-left:auto"><input type="checkbox" id="tPack"> Bán theo nhiều gói hàng</label></div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+<script>
+function sync(){
+  var v=tVar.checked,e=tExp.checked,w=tWt.checked,p=tPack.checked&&!w;
+  boxVar.hidden=!v; boxExp.hidden=!e; boxWt.hidden=!w; boxPack.hidden=!p;
+  boxPrice.hidden=v||p;
+  priceLabel.textContent=w?"Giá bán (đ/kg)":"Giá bán (đ)";
+  tPack.disabled=w;
+}
+["tVar","tExp","tWt","tPack"].forEach(function(id){document.getElementById(id).addEventListener("change",sync)});sync();
+</script>
+</body>
+</html>

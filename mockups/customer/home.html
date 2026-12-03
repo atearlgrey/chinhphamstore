@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Trang chủ</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="home">
+<div id="c-header"></div>
+<main class="c-main">
+  <section class="hero">
+    <h1>Hàng chọn kỹ, giao tận nhà</h1>
+    <p>Thực phẩm tươi, quần áo, giày dép. Đặt hàng không cần tài khoản, cửa hàng sẽ gọi xác nhận.</p>
+    <a class="btn accent" href="products.html">Mua sắm ngay</a>
+  </section>
+
+  <div class="section-title"><h2>Danh mục</h2></div>
+  <div class="cat-grid">
+    <a class="cat" href="products.html"><div class="ph g1">R</div>Rau củ</a>
+    <a class="cat" href="products.html"><div class="ph g2">T</div>Thịt cá</a>
+    <a class="cat" href="products.html"><div class="ph g3">K</div>Đồ khô</a>
+    <a class="cat" href="products.html"><div class="ph g4">Q</div>Quần áo</a>
+    <a class="cat" href="products.html"><div class="ph g5">G</div>Giày dép</a>
+    <a class="cat" href="products.html"><div class="ph g6">S</div>Set quà</a>
+  </div>
+
+  <div class="section-title"><h2>Bán chạy</h2><a href="products.html" class="small">Xem tất cả</a></div>
+  <div class="p-grid">
+    <a class="p-card" href="product-detail.html"><span class="tag badge orange">Giảm 15%</span><div class="ph g1">Cà</div><div class="name">Cà chua bi hữu cơ (bán theo cân)</div><div><span class="price">68.000đ/kg</span></div><span class="badge green">Hàng cân</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g4">Áo</div><div class="name">Áo thun cotton nam cổ tròn</div><div><span class="price">159.000đ</span><span class="price-old">199.000đ</span></div><span class="badge">Nhiều size, màu</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g3">Nư</div><div class="name">Nước khoáng 500ml</div><div><span class="price">6.000đ</span></div><span class="badge blue">Lẻ, lốc 6, thùng 24</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g5">Gi</div><div class="name">Giày sneaker trắng unisex</div><div><span class="price">450.000đ</span></div><span class="badge">Nhiều size</span></a>
+  </div>
+
+  <div class="section-title"><h2>Set quà tặng</h2><a href="products.html" class="small">Xem tất cả</a></div>
+  <div class="p-grid">
+    <a class="p-card" href="product-detail.html"><div class="ph g6">Set</div><div class="name">Set quà Tết trái cây tuyển chọn</div><div><span class="price">390.000đ</span></div><span class="badge yellow">Set 5 món</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g2">Set</div><div class="name">Set bữa tối gia đình</div><div><span class="price">259.000đ</span></div><span class="badge yellow">Set 4 món</span></a>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <div class="row"><span style="color:var(--accent)">__STAR__</span><div class="grow"><strong>Tích điểm mỗi đơn hàng</strong><div class="muted small">Cứ 10.000đ được 1 điểm, dùng điểm để giảm cho đơn sau. Đăng ký tài khoản để đổi điểm.</div></div><a class="btn sm" href="register.html">Đăng ký</a></div>
+  </div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+<script>document.querySelectorAll("span").forEach(function(s){if(s.textContent==="__STAR__")s.innerHTML=ic("star")});</script>
+</body>
+</html>

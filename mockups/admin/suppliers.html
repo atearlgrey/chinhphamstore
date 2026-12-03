@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Nhà cung cấp</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="suppliers" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Nhà cung cấp</h1><a class="btn" href="#form">Thêm nhà cung cấp</a></div>
+  <div class="toolbar"><input type="search" placeholder="Tìm tên hoặc số điện thoại..."></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Nhà cung cấp</th><th>Người liên hệ</th><th>Điện thoại</th><th>Nhóm hàng</th><th class="num">Số lô đã nhập</th><th>Trạng thái</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><strong>Nông trại Xanh</strong></td><td>Chị Mai</td><td>0901 000 111</td><td>Rau củ, trái cây</td><td class="num">48</td><td><span class="badge green">Đang hợp tác</span></td><td><a href="#form">Sửa</a></td></tr>
+      <tr><td><strong>Công ty Nước Việt</strong></td><td>Anh Nam</td><td>0902 000 222</td><td>Đồ uống</td><td class="num">12</td><td><span class="badge green">Đang hợp tác</span></td><td><a href="#form">Sửa</a></td></tr>
+      <tr><td><strong>Lò mổ An Phát</strong></td><td>Anh Phát</td><td>0903 000 333</td><td>Thịt</td><td class="num">31</td><td><span class="badge green">Đang hợp tác</span></td><td><a href="#form">Sửa</a></td></tr>
+      <tr><td><strong>Xưởng may Thành Công</strong></td><td>Chị Hoa</td><td>0904 000 444</td><td>Quần áo</td><td class="num">6</td><td><span class="badge">Tạm ngưng</span></td><td><a href="#form">Sửa</a></td></tr>
+    </tbody></table></div>
+
+  <div class="card" id="form" style="margin-top:14px">
+    <h3>Nông trại Xanh</h3>
+    <div class="grid2">
+      <div class="field"><label>Tên nhà cung cấp</label><input type="text" value="Nông trại Xanh"></div>
+      <div class="field"><label>Người liên hệ</label><input type="text" value="Chị Mai"></div>
+      <div class="field"><label>Điện thoại</label><input type="tel" value="0901 000 111"></div>
+      <div class="field"><label>Mã số thuế (nếu có)</label><input type="text"></div>
+    </div>
+    <div class="field"><label>Địa chỉ</label><input type="text" value="Xã Tân Phú, Huyện Đức Hòa, Long An"></div>
+    <div class="field"><label>Ghi chú (điều khoản thanh toán, thời gian giao...)</label><textarea>Giao trước 6h sáng. Thanh toán cuối tháng.</textarea></div>
+    <div class="row"><button class="btn">Lưu</button><button class="btn ghost">Tạm ngưng hợp tác</button></div>
+    <h3 style="margin-top:18px">Lô hàng gần đây</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Lô</th><th>Sản phẩm</th><th>Ngày nhập</th><th class="num">Số lượng</th><th class="num admin-only">Giá vốn</th></tr></thead>
+      <tbody>
+        <tr><td>0133</td><td>Cà chua bi hữu cơ</td><td>01/12</td><td class="num">40 kg</td><td class="num admin-only">47.000đ/kg</td></tr>
+        <tr><td>0128</td><td>Cà chua bi hữu cơ</td><td>28/11</td><td class="num">20 kg</td><td class="num admin-only">46.000đ/kg</td></tr>
+      </tbody></table></div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

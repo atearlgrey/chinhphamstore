@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Tổng quan</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="dashboard" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Tổng quan hôm nay</h1><span class="muted small">03/12/2024</span></div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">Đơn chờ xác nhận</div><div class="v" style="color:var(--accent)">7</div><div class="d"><a href="orders.html">Cần gọi điện ngay</a></div></div>
+    <div class="stat"><div class="k">Đơn đang xử lý</div><div class="v">12</div><div class="d muted">Soạn hàng, đang giao</div></div>
+    <div class="stat admin-only"><div class="k">Doanh thu hôm nay</div><div class="v">8.420.000đ</div><div class="d up">+12% so với hôm qua</div></div>
+    <div class="stat admin-only"><div class="k">Lợi nhuận hôm nay</div><div class="v">2.130.000đ</div><div class="d muted">Theo giá vốn lô đã xuất</div></div>
+    <div class="stat staff-note hidden"><div class="k">Đã hoàn tất hôm nay</div><div class="v">18</div><div class="d muted">Doanh thu và lợi nhuận chỉ Quản trị viên xem</div></div>
+  </div>
+
+  <div class="grid2" style="margin-top:14px;align-items:start">
+    <div class="card">
+      <div class="row between"><h3 style="margin:0">Đơn cần xử lý</h3><a class="small" href="orders.html">Xem tất cả</a></div>
+      <div class="table-wrap" style="margin-top:8px"><table>
+        <thead><tr><th>Mã</th><th>Khách</th><th>Trạng thái</th></tr></thead>
+        <tbody>
+          <tr><td><a href="order-detail.html">CP-241203-0009</a></td><td>0988 111 222</td><td><span class="badge yellow">Chờ xác nhận</span></td></tr>
+          <tr><td><a href="order-detail.html">CP-241203-0008</a></td><td>Trần Thị B</td><td><span class="badge yellow">Chờ xác nhận</span></td></tr>
+          <tr><td><a href="order-detail.html">CP-241203-0006</a></td><td>0903 456 789</td><td><span class="badge blue">Đang soạn hàng</span></td></tr>
+          <tr><td><a href="order-detail.html">CP-241203-0005</a></td><td>Lê Văn C</td><td><span class="badge blue">Sẵn sàng giao</span></td></tr>
+        </tbody></table></div>
+    </div>
+
+    <div class="card">
+      <div class="row between"><h3 style="margin:0">Cảnh báo kho</h3><a class="small" href="inventory.html">Xem kho</a></div>
+      <div class="stack" style="margin-top:8px">
+        <div class="notice danger small"><strong>3 lô hết hạn trong 3 ngày:</strong> Cà chua bi (lô 0128), Thịt ba chỉ (lô 0131), Sữa tươi (lô 0125).</div>
+        <div class="notice warn small"><strong>5 sản phẩm sắp hết hàng</strong> (dưới mức tối thiểu): Gạo ST25 5kg, Nước khoáng 500ml, Áo thun trắng M, ...</div>
+        <div class="notice small"><strong>2 đơn có hàng cân lệch trên 10%</strong> đang chờ nhân viên gọi khách.</div>
+      </div>
+    </div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

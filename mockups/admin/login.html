@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Đăng nhập quản trị</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="card login-card">
+    <div class="center" style="margin-bottom:14px"><div class="c-logo" style="color:var(--primary-dark);justify-content:center"><span class="mark" style="background:var(--primary);color:#fff">CP</span>Chính Phạm Store</div><div class="muted small">Trang quản trị nội bộ</div></div>
+    <div class="field"><label for="u">Tên đăng nhập</label><input id="u" type="text"></div>
+    <div class="field"><label for="p">Mật khẩu</label><input id="p" type="password"></div>
+    <a class="btn block" href="dashboard.html" id="go">Đăng nhập</a>
+    <div class="notice warn small" style="margin-top:14px">
+      <strong>Chỉ bản demo giai đoạn 1:</strong> không có đăng nhập thật. Chọn nhanh vai trò để xem phân quyền.
+      <div class="row" style="margin-top:8px"><button class="btn ghost sm grow" onclick="localStorage.setItem('cp_role','admin');location.href='dashboard.html'">Vào là Quản trị viên</button><button class="btn ghost sm grow" onclick="localStorage.setItem('cp_role','staff');location.href='dashboard.html'">Vào là Nhân viên</button></div>
+    </div>
+  </div>
+</div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Set hàng</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="sets" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Set hàng</h1><a class="btn" href="#form">Thêm set</a></div>
+  <div class="notice small" style="margin-bottom:12px">Set là tổ hợp nhiều sản phẩm bán chung một giá. Set không có tồn kho riêng: bán 1 set thì trừ tồn từng món bên trong. Số set bán được = món nào ít nhất quyết định.</div>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Set</th><th>Số món</th><th class="num">Giá set</th><th class="num">Giá nếu mua lẻ</th><th class="num admin-only">Giá vốn ước tính</th><th class="num">Bán được tối đa</th><th>Trạng thái</th></tr></thead>
+    <tbody>
+      <tr><td><div class="row"><div class="ph sm g6">Set</div><strong>Set quà Tết trái cây tuyển chọn</strong></div></td><td>5</td><td class="num">390.000đ</td><td class="num">430.000đ</td><td class="num admin-only">285.000đ</td><td class="num">14 set</td><td><span class="badge green">Đang bán</span></td></tr>
+      <tr><td><div class="row"><div class="ph sm g2">Set</div><strong>Set bữa tối gia đình</strong></div></td><td>4</td><td class="num">259.000đ</td><td class="num">285.000đ</td><td class="num admin-only">190.000đ</td><td class="num">3 set <span class="badge yellow">Cá hồi sắp hết</span></td><td><span class="badge green">Đang bán</span></td></tr>
+    </tbody></table></div>
+
+  <div class="card" id="form" style="margin-top:14px">
+    <h3>Thiết lập set: Set quà Tết trái cây tuyển chọn</h3>
+    <div class="grid2">
+      <div class="field"><label>Tên set</label><input type="text" value="Set quà Tết trái cây tuyển chọn"></div>
+      <div class="field"><label>Giá bán set (đ)</label><input type="number" value="390000"></div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Sản phẩm trong set</th><th class="num">Số lượng</th><th class="num">Giá lẻ</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>Cam sành</td><td class="num"><input type="number" value="1" style="width:80px"> kg</td><td class="num">60.000đ</td><td><a href="#" style="color:var(--danger)">Xóa</a></td></tr>
+        <tr><td>Xoài cát</td><td class="num"><input type="number" value="1" style="width:80px"> kg</td><td class="num">90.000đ</td><td><a href="#" style="color:var(--danger)">Xóa</a></td></tr>
+        <tr><td>Nho xanh hộp 500g</td><td class="num"><input type="number" value="1" style="width:80px"></td><td class="num">120.000đ</td><td><a href="#" style="color:var(--danger)">Xóa</a></td></tr>
+        <tr><td>Hạt điều rang muối 250g</td><td class="num"><input type="number" value="1" style="width:80px"></td><td class="num">110.000đ</td><td><a href="#" style="color:var(--danger)">Xóa</a></td></tr>
+        <tr><td>Hộp quà</td><td class="num"><input type="number" value="1" style="width:80px"></td><td class="num">50.000đ</td><td><a href="#" style="color:var(--danger)">Xóa</a></td></tr>
+      </tbody></table></div>
+    <div class="row between wrap" style="margin-top:10px"><button class="btn ghost sm">Thêm sản phẩm vào set</button><span class="small">Tổng giá lẻ 430.000đ, giá set 390.000đ, khách tiết kiệm 40.000đ.</span></div>
+    <div class="notice warn small" style="margin-top:10px">Món bán theo cân (cam, xoài) trong set được cân khi soạn hàng, nhưng giá set giữ nguyên. Khác với mua lẻ, không tính chênh lệch cân. Cần chủ cửa hàng xác nhận cách này.</div>
+    <div class="row" style="margin-top:12px"><button class="btn">Lưu set</button></div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

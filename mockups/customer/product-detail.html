@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Chi tiết sản phẩm</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="products">
+<div id="c-header"></div>
+<main class="c-main">
+  <div class="notice warn small" style="margin-bottom:12px">
+    Chỉ có trong bản vẽ: chọn loại sản phẩm để xem 4 kiểu bán. Bản thật chỉ hiện đúng một kiểu theo từng sản phẩm.
+    <div class="chips" style="margin-top:8px">
+      <span class="chip on" data-pick="kind" data-kind="variant">Áo (size, màu)</span>
+      <span class="chip" data-pick="kind" data-kind="pack">Nước (gói hàng)</span>
+      <span class="chip" data-pick="kind" data-kind="weight">Cà chua (hàng cân)</span>
+      <span class="chip" data-pick="kind" data-kind="set">Set quà</span>
+    </div>
+  </div>
+
+  <div class="two-col rev" style="grid-template-columns:1fr">
+    <div class="grid2" style="align-items:start">
+      <div>
+        <div class="ph g4" id="mainImg" style="font-size:4rem">Áo</div>
+        <div class="row" style="margin-top:8px"><div class="ph sm g4">Áo</div><div class="ph sm g2">Áo</div><div class="ph sm g3">Áo</div></div>
+      </div>
+
+      <div class="stack">
+        <div class="crumbs" style="margin:0"><a href="products.html">Sản phẩm</a> / <span id="cat">Quần áo</span></div>
+        <h1 id="pname">Áo thun cotton nam cổ tròn</h1>
+        <div><span class="price" id="pprice" style="font-size:1.5rem">159.000đ</span><span class="price-old" id="pold">199.000đ</span></div>
+        <div class="small muted" id="pnote">Mã: AT-001</div>
+
+        <!-- Biến thể -->
+        <div data-kind-box="variant">
+          <label>Màu sắc: <span class="muted" style="font-weight:400">Trắng</span></label>
+          <div class="row" style="margin-bottom:12px"><span class="swatch on" data-pick="color" style="background:#fff"></span><span class="swatch" data-pick="color" style="background:#222"></span><span class="swatch" data-pick="color" style="background:#1565c0"></span></div>
+          <label>Kích cỡ</label>
+          <div class="row wrap"><span class="chip size" data-pick="size">S</span><span class="chip size on" data-pick="size">M</span><span class="chip size" data-pick="size">L</span><span class="chip size off">XL</span></div>
+          <div class="hint">Size XL (màu trắng) đã hết hàng. Còn 12 sản phẩm size M, màu trắng.</div>
+        </div>
+
+        <!-- Gói hàng -->
+        <div data-kind-box="pack" class="hidden">
+          <label>Chọn cách mua</label>
+          <label class="opt on" data-pick="pack"><input type="radio" name="pack" checked><span class="grow"><strong>Chai lẻ</strong><br><span class="muted small">1 chai</span></span><span class="price">6.000đ</span></label>
+          <label class="opt" data-pick="pack"><input type="radio" name="pack"><span class="grow"><strong>Lốc 6 chai</strong><br><span class="muted small">Tiết kiệm 1.000đ</span></span><span class="price">35.000đ</span></label>
+          <label class="opt" data-pick="pack"><input type="radio" name="pack"><span class="grow"><strong>Thùng 24 chai</strong><br><span class="muted small">Tiết kiệm 12.000đ</span></span><span class="price">132.000đ</span></label>
+        </div>
+
+        <!-- Hàng cân -->
+        <div data-kind-box="weight" class="hidden">
+          <label>Khối lượng dự kiến</label>
+          <div class="row wrap" style="margin-bottom:8px"><span class="chip on" data-pick="w">0,5 kg</span><span class="chip" data-pick="w">1 kg</span><span class="chip" data-pick="w">2 kg</span><span class="chip" data-pick="w">Khác</span></div>
+          <div class="notice warn small">Đây là <strong>giá tạm tính</strong>. Cửa hàng cân thực tế khi soạn hàng và tính tiền theo số cân thật. Nếu lệch trên 10%, nhân viên sẽ gọi báo bạn trước khi giao.</div>
+          <div class="sum-row" style="margin-top:8px"><span>Tạm tính (0,5 kg)</span><strong class="price">34.000đ</strong></div>
+        </div>
+
+        <!-- Set -->
+        <div data-kind-box="set" class="hidden">
+          <label>Trong set gồm</label>
+          <div class="card" style="padding:8px 12px">
+            <div class="cart-line"><div class="ph sm g1">Cam</div><div class="grow">Cam sành 1 kg</div><span class="muted">x1</span></div>
+            <div class="cart-line"><div class="ph sm g2">Xoài</div><div class="grow">Xoài cát 1 kg</div><span class="muted">x1</span></div>
+            <div class="cart-line"><div class="ph sm g3">Nho</div><div class="grow">Nho xanh hộp 500g</div><span class="muted">x1</span></div>
+            <div class="cart-line"><div class="ph sm g4">Hạt</div><div class="grow">Hạt điều rang muối 250g</div><span class="muted">x1</span></div>
+            <div class="cart-line"><div class="ph sm g6">Hộp</div><div class="grow">Hộp quà</div><span class="muted">x1</span></div>
+          </div>
+          <div class="hint">Mua set thì không chọn riêng từng món. Nếu một món hết hàng, set sẽ báo hết hàng.</div>
+        </div>
+
+        <div class="row" style="margin-top:6px">
+          <div class="qty"><button aria-label="Giảm">-</button><span>1</span><button aria-label="Tăng">+</button></div>
+          <a class="btn accent grow" href="cart.html">Thêm vào giỏ</a>
+        </div>
+        <div class="small muted">Còn hàng. Giao trong khu vực, phí theo quận/huyện.</div>
+
+        <div class="card">
+          <h3>Mô tả</h3>
+          <p class="small muted" id="pdesc">Chất liệu cotton 100%, thoáng mát, co giãn nhẹ. Form regular.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+<script>
+var DATA = {
+  variant: {name:"Áo thun cotton nam cổ tròn",price:"159.000đ",old:"199.000đ",note:"Mã: AT-001",cat:"Quần áo",img:"Áo",g:"g4",desc:"Chất liệu cotton 100%, thoáng mát, co giãn nhẹ. Form regular."},
+  pack: {name:"Nước khoáng 500ml",price:"từ 6.000đ",old:"",note:"Mã: NK-500. Tồn kho dùng chung cho mọi cách mua.",cat:"Đồ uống",img:"Nư",g:"g3",desc:"Nước khoáng thiên nhiên đóng chai 500ml."},
+  weight: {name:"Cà chua bi hữu cơ",price:"68.000đ/kg",old:"80.000đ/kg",note:"Hạn dùng: tối thiểu 5 ngày kể từ ngày giao",cat:"Rau củ",img:"Cà",g:"g1",desc:"Cà chua bi trồng hữu cơ, vị ngọt, ăn sống hoặc nấu canh."},
+  set: {name:"Set quà Tết trái cây tuyển chọn",price:"390.000đ",old:"430.000đ",note:"Set 5 món. Giá rẻ hơn mua lẻ 40.000đ.",cat:"Set quà",img:"Set",g:"g6",desc:"Tuyển chọn trái cây và hạt, đóng hộp quà."}
+};
+document.querySelectorAll("[data-kind]").forEach(function(c){c.addEventListener("click",function(){
+  var k=c.getAttribute("data-kind"),d=DATA[k];
+  document.querySelectorAll("[data-kind-box]").forEach(function(b){b.classList.toggle("hidden",b.getAttribute("data-kind-box")!==k)});
+  document.getElementById("pname").textContent=d.name;document.getElementById("pprice").textContent=d.price;
+  document.getElementById("pold").textContent=d.old;document.getElementById("pnote").textContent=d.note;
+  document.getElementById("cat").textContent=d.cat;document.getElementById("pdesc").textContent=d.desc;
+  var m=document.getElementById("mainImg");m.textContent=d.img;m.className="ph "+d.g;
+});});
+</script>
+</body>
+</html>

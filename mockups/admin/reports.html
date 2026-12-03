@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Doanh thu và lợi nhuận</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="reports" data-root=".." data-admin-page>
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Doanh thu và lợi nhuận</h1><div class="row"><select aria-label="Năm" style="width:auto"><option>Năm 2024</option><option>Năm 2023</option></select><button class="btn ghost">Xuất Excel</button></div></div>
+
+  <div class="stats" style="margin-bottom:14px">
+    <div class="stat"><div class="k">Doanh thu tháng 12 (đến nay)</div><div class="v">42.800.000đ</div><div class="d up">+8% so với cùng kỳ tháng 11</div></div>
+    <div class="stat"><div class="k">Lợi nhuận gộp tháng 12</div><div class="v">11.230.000đ</div><div class="d muted">Biên 26,2%</div></div>
+    <div class="stat"><div class="k">Số đơn hoàn tất</div><div class="v">186</div><div class="d muted">Trung bình 230.000đ/đơn</div></div>
+    <div class="stat"><div class="k">Hàng hủy do hết hạn</div><div class="v" style="color:var(--danger)">1.350.000đ</div><div class="d muted">Tính vào chi phí</div></div>
+  </div>
+
+  <div class="card">
+    <div class="row between wrap"><h3 style="margin:0">Doanh thu và lợi nhuận theo tháng, 2024</h3><div class="legend"><span><i style="background:var(--primary)"></i>Doanh thu</span><span><i style="background:var(--accent)"></i>Lợi nhuận</span></div></div>
+    <div class="bars" role="img" aria-label="Biểu đồ doanh thu và lợi nhuận theo tháng, số liệu minh họa">
+      <div class="b"><div class="pair"><i style="height:38%"></i><i class="p" style="height:10%"></i></div>T1</div>
+      <div class="b"><div class="pair"><i style="height:44%"></i><i class="p" style="height:12%"></i></div>T2</div>
+      <div class="b"><div class="pair"><i style="height:41%"></i><i class="p" style="height:11%"></i></div>T3</div>
+      <div class="b"><div class="pair"><i style="height:50%"></i><i class="p" style="height:13%"></i></div>T4</div>
+      <div class="b"><div class="pair"><i style="height:55%"></i><i class="p" style="height:15%"></i></div>T5</div>
+      <div class="b"><div class="pair"><i style="height:52%"></i><i class="p" style="height:14%"></i></div>T6</div>
+      <div class="b"><div class="pair"><i style="height:60%"></i><i class="p" style="height:16%"></i></div>T7</div>
+      <div class="b"><div class="pair"><i style="height:64%"></i><i class="p" style="height:17%"></i></div>T8</div>
+      <div class="b"><div class="pair"><i style="height:70%"></i><i class="p" style="height:19%"></i></div>T9</div>
+      <div class="b"><div class="pair"><i style="height:76%"></i><i class="p" style="height:20%"></i></div>T10</div>
+      <div class="b"><div class="pair"><i style="height:88%"></i><i class="p" style="height:23%"></i></div>T11</div>
+      <div class="b"><div class="pair"><i style="height:72%"></i><i class="p" style="height:19%"></i></div>T12</div>
+    </div>
+    <div class="hint">Số liệu minh họa. Lợi nhuận gộp = doanh thu hàng hóa trừ giá vốn của lô đã xuất, chưa trừ phí vận hành.</div>
+  </div>
+
+  <div class="table-wrap" style="margin-top:14px"><table>
+    <thead><tr><th>Tháng</th><th class="num">Số đơn</th><th class="num">Doanh thu</th><th class="num">Giá vốn</th><th class="num">Lợi nhuận gộp</th><th class="num">Biên</th><th class="num">Hủy hết hạn</th></tr></thead>
+    <tbody>
+      <tr><td>12/2024 (đến nay)</td><td class="num">186</td><td class="num">42.800.000đ</td><td class="num">31.570.000đ</td><td class="num">11.230.000đ</td><td class="num">26,2%</td><td class="num">1.350.000đ</td></tr>
+      <tr><td>11/2024</td><td class="num">241</td><td class="num">55.400.000đ</td><td class="num">40.500.000đ</td><td class="num">14.900.000đ</td><td class="num">26,9%</td><td class="num">2.100.000đ</td></tr>
+      <tr><td>10/2024</td><td class="num">205</td><td class="num">47.900.000đ</td><td class="num">35.300.000đ</td><td class="num">12.600.000đ</td><td class="num">26,3%</td><td class="num">1.800.000đ</td></tr>
+    </tbody></table></div>
+
+  <div class="grid2" style="margin-top:14px;align-items:start">
+    <div class="card">
+      <h3>Sản phẩm bán chạy tháng này</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Sản phẩm</th><th class="num">Doanh thu</th><th class="num">Lợi nhuận</th></tr></thead>
+        <tbody>
+          <tr><td>Áo thun cotton nam</td><td class="num">6.360.000đ</td><td class="num">2.960.000đ</td></tr>
+          <tr><td>Gạo ST25 5kg</td><td class="num">5.550.000đ</td><td class="num">1.050.000đ</td></tr>
+          <tr><td>Thịt ba chỉ heo</td><td class="num">4.725.000đ</td><td class="num">1.225.000đ</td></tr>
+        </tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>Doanh thu theo ngành hàng (tháng này)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ngành hàng</th><th class="num">Doanh thu</th><th class="num">Tỷ trọng</th></tr></thead>
+        <tbody>
+          <tr><td>Thực phẩm</td><td class="num">24.100.000đ</td><td class="num">56%</td></tr>
+          <tr><td>Quần áo</td><td class="num">12.300.000đ</td><td class="num">29%</td></tr>
+          <tr><td>Giày dép</td><td class="num">6.400.000đ</td><td class="num">15%</td></tr>
+        </tbody></table></div>
+    </div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

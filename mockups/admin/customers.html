@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị - Khách hàng và điểm</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="customers" data-root="..">
+<div class="a-shell"><div id="a-side"></div><div><div id="a-top"></div>
+<main class="a-main">
+  <div class="a-title"><h1>Khách hàng và điểm</h1></div>
+  <div class="toolbar"><input type="search" placeholder="Tìm tên hoặc số điện thoại..."><select aria-label="Lọc"><option>Tất cả khách</option><option>Có tài khoản</option><option>Chưa có tài khoản</option></select></div>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Khách hàng</th><th>Số điện thoại</th><th>Tài khoản</th><th class="num">Số đơn</th><th class="num">Tổng mua</th><th class="num">Điểm</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Nguyễn Văn A</td><td>0912 345 678</td><td><span class="badge green">Có</span></td><td class="num">14</td><td class="num">6.280.000đ</td><td class="num">1.250</td><td><a href="#detail">Xem</a></td></tr>
+      <tr><td>Trần Thị B</td><td>0988 222 333</td><td><span class="badge green">Có</span></td><td class="num">9</td><td class="num">4.110.000đ</td><td class="num">410</td><td><a href="#detail">Xem</a></td></tr>
+      <tr><td>(Chưa có tên)</td><td>0903 456 789</td><td><span class="badge">Chưa</span></td><td class="num">3</td><td class="num">520.000đ</td><td class="num">52 <span class="muted small">(chờ đăng ký)</span></td><td><a href="#detail">Xem</a></td></tr>
+      <tr><td>Lê Văn C</td><td>0977 888 999</td><td><span class="badge green">Có</span></td><td class="num">22</td><td class="num">11.940.000đ</td><td class="num">2.870</td><td><a href="#detail">Xem</a></td></tr>
+    </tbody></table></div>
+
+  <div class="card" id="detail" style="margin-top:14px">
+    <div class="row between wrap"><div><h3 style="margin:0">Nguyễn Văn A</h3><div class="muted small">0912 345 678. Có tài khoản từ 01/10/2024</div></div><div class="row"><a class="btn ghost sm" href="orders.html">Xem đơn hàng</a><button class="btn ghost sm admin-only">Điều chỉnh điểm</button></div></div>
+    <div class="grid3" style="margin-top:12px">
+      <div class="stat"><div class="k">Điểm hiện có</div><div class="v">1.250</div></div>
+      <div class="stat"><div class="k">Đã tích</div><div class="v">1.650</div></div>
+      <div class="stat"><div class="k">Đã dùng</div><div class="v">400</div></div>
+    </div>
+    <div class="hint" style="margin-top:8px">Quy tắc hiện tại (do chủ cửa hàng quyết, chỉnh trong cài đặt): 10.000đ được 1 điểm; 1 điểm đổi 1.000đ; đổi tối đa 50% đơn; điểm không hết hạn.</div>
+  </div>
+</main>
+</div></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Sản phẩm</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="products">
+<div id="c-header"></div>
+<main class="c-main">
+  <div class="crumbs"><a href="home.html">Trang chủ</a> / Sản phẩm</div>
+  <h1>Tất cả sản phẩm</h1>
+
+  <div class="chips" style="margin-bottom:10px">
+    <span class="chip on" data-pick="cat">Tất cả</span>
+    <span class="chip" data-pick="cat">Rau củ</span>
+    <span class="chip" data-pick="cat">Thịt cá</span>
+    <span class="chip" data-pick="cat">Đồ khô</span>
+    <span class="chip" data-pick="cat">Quần áo</span>
+    <span class="chip" data-pick="cat">Giày dép</span>
+    <span class="chip" data-pick="cat">Set quà</span>
+  </div>
+
+  <div class="row wrap" style="margin-bottom:12px">
+    <select style="width:auto;flex:1;min-width:150px" aria-label="Sắp xếp"><option>Mới nhất</option><option>Giá thấp đến cao</option><option>Giá cao đến thấp</option><option>Bán chạy</option></select>
+    <select style="width:auto;flex:1;min-width:150px" aria-label="Loại"><option>Mọi loại</option><option>Hàng cân</option><option>Có gói hàng</option><option>Set hàng</option><option>Có nhiều size, màu</option></select>
+    <label class="check" style="flex:none"><input type="checkbox" checked> Còn hàng</label>
+  </div>
+
+  <div class="p-grid">
+    <a class="p-card" href="product-detail.html"><span class="tag badge orange">Giảm 15%</span><div class="ph g1">Cà</div><div class="name">Cà chua bi hữu cơ</div><div><span class="price">68.000đ/kg</span></div><span class="badge green">Hàng cân</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g2">Th</div><div class="name">Thịt ba chỉ heo</div><div><span class="price">135.000đ/kg</span></div><span class="badge green">Hàng cân</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g3">Nư</div><div class="name">Nước khoáng 500ml</div><div><span class="price">6.000đ</span></div><span class="badge blue">Lẻ, lốc 6, thùng 24</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g4">Áo</div><div class="name">Áo thun cotton nam cổ tròn</div><div><span class="price">159.000đ</span><span class="price-old">199.000đ</span></div><span class="badge">Nhiều size, màu</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g5">Gi</div><div class="name">Giày sneaker trắng unisex</div><div><span class="price">450.000đ</span></div><span class="badge">Nhiều size</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g6">Set</div><div class="name">Set quà Tết trái cây tuyển chọn</div><div><span class="price">390.000đ</span></div><span class="badge yellow">Set 5 món</span></a>
+    <a class="p-card" href="product-detail.html"><div class="ph g1">Gạ</div><div class="name">Gạo ST25 túi 5kg</div><div><span class="price">185.000đ</span></div><span class="badge blue">Túi 5kg, bao 25kg</span></a>
+    <a class="p-card" href="product-detail.html" style="opacity:.6"><div class="ph g2">Cá</div><div class="name">Cá hồi phi lê</div><div><span class="price">320.000đ/kg</span></div><span class="badge red">Hết hàng</span></a>
+  </div>
+
+  <div class="row" style="justify-content:center;margin-top:18px"><button class="btn ghost">Xem thêm</button></div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

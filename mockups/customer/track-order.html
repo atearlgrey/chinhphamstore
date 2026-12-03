@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Tra cứu đơn hàng</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="account">
+<div id="c-header"></div>
+<main class="c-main" style="max-width:720px">
+  <h1>Tra cứu đơn hàng</h1>
+  <div class="card">
+    <div class="grid2">
+      <div class="field"><label for="c">Mã đơn hàng</label><input id="c" type="text" value="CP-241203-0007"></div>
+      <div class="field"><label for="p">Số điện thoại đặt hàng</label><input id="p" type="tel" value="0912 345 678"></div>
+    </div>
+    <button class="btn block">Tra cứu</button>
+    <div class="hint">Chỉ xem được trạng thái. Muốn sửa hoặc hủy đơn, vui lòng gọi cửa hàng.</div>
+  </div>
+
+  <div class="card">
+    <div class="row between wrap"><div><div class="muted small">Đơn hàng</div><strong style="font-size:1.2rem">CP-241203-0007</strong></div><span class="badge orange">Đang giao</span></div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:12px 0">
+    <ul class="tl">
+      <li class="now"><div class="t">Đang giao</div><div class="d">03/12 15:10. Người giao: Anh Hùng. Mã vận đơn: HUNG-0312</div></li>
+      <li class="done"><div class="t">Sẵn sàng giao</div><div class="d">03/12 14:40</div></li>
+      <li class="done"><div class="t">Đã soạn và cân hàng</div><div class="d">03/12 14:35</div></li>
+      <li class="done"><div class="t">Đã xác nhận qua điện thoại</div><div class="d">03/12 11:05</div></li>
+      <li class="done"><div class="t">Đã nhận đơn</div><div class="d">03/12 10:42</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Chi tiết</h3>
+    <div class="cart-line"><div class="grow small">Áo thun cotton, Trắng M x2</div><span class="small">318.000đ</span></div>
+    <div class="cart-line"><div class="grow small">Cà chua bi hữu cơ <span class="badge green">cân</span><br><span class="muted">Đặt 1 kg, cân thực tế <strong>1,08 kg</strong></span></div><span class="small">73.440đ</span></div>
+    <div class="cart-line"><div class="grow small">Nước khoáng, lốc 6 x1</div><span class="small">35.000đ</span></div>
+    <div class="sum-row"><span>Phí giao hàng</span><span>20.000đ</span></div>
+    <div class="sum-row total"><span>Cần thanh toán (COD)</span><span class="price">446.440đ</span></div>
+    <div class="hint">Số tiền đã chốt theo cân thực tế.</div>
+  </div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>

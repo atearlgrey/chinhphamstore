@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính Phạm Store - Đăng nhập</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-active="account">
+<div id="c-header"></div>
+<main class="c-main" style="max-width:440px">
+  <h1>Đăng nhập</h1>
+  <div class="card">
+    <div class="field"><label for="p">Số điện thoại</label><input id="p" type="tel" placeholder="09xx xxx xxx"></div>
+    <div class="field"><label for="pw">Mật khẩu</label><input id="pw" type="password"></div>
+    <a class="btn block" href="account.html">Đăng nhập</a>
+    <div class="row between" style="margin-top:12px"><a class="small" href="#forgot">Quên mật khẩu?</a><a class="small" href="register.html">Đăng ký mới</a></div>
+  </div>
+
+  <div class="card" id="forgot">
+    <h3>Quên mật khẩu</h3>
+    <div class="field"><label for="p2">Số điện thoại</label><input id="p2" type="tel" placeholder="09xx xxx xxx"></div>
+    <button class="btn ghost block">Gửi mã OTP</button>
+    <div class="hint">Nhập mã OTP xong mới được đặt mật khẩu mới (giống bước OTP khi đăng ký).</div>
+  </div>
+
+  <div class="notice small" style="margin-top:12px">Không muốn đăng ký? Bạn vẫn đặt hàng được, chỉ cần số điện thoại.</div>
+</main>
+<div id="c-footer"></div>
+<script src="../assets/shared.js"></script>
+</body>
+</html>
