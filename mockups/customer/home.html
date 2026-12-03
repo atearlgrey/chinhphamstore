@@ -9,42 +9,72 @@
 <body data-active="home">
 <div id="c-header"></div>
 <main class="c-main">
-  <section class="hero">
-    <h1>Hàng chọn kỹ, giao tận nhà</h1>
-    <p>Thực phẩm tươi, quần áo, giày dép. Đặt hàng không cần tài khoản, cửa hàng sẽ gọi xác nhận.</p>
-    <a class="btn accent" href="products.html">Mua sắm ngay</a>
+  <section class="hero2" aria-labelledby="hero-title">
+    <div>
+      <span class="eyebrow">Đặt hàng không cần tài khoản</span>
+      <h1 id="hero-title">Hàng chọn kỹ, cân đúng, giao tận nhà</h1>
+      <p>Thực phẩm tươi, quần áo, giày dép trong một cửa hàng. Đặt xong, cửa hàng gọi xác nhận rồi mới chuẩn bị hàng.</p>
+      <div class="row wrap" style="margin-top:14px">
+        <a class="btn accent" href="products.html">Mua sắm ngay</a>
+        <a class="btn ghost" href="track-order.html">Tra cứu đơn hàng</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="ph g1">Rau củ</div><div class="ph g4">Áo</div><div class="ph g2">Thịt cá</div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Cam kết của cửa hàng">
+    <div class="trust-item"><span class="ico"><i data-ic="scale"></i></span><div><strong>Cân thật</strong>Tính tiền theo số cân thực tế</div></div>
+    <div class="trust-item"><span class="ico"><i data-ic="phone"></i></span><div><strong>Gọi xác nhận</strong>Trước khi chuẩn bị và giao</div></div>
+    <div class="trust-item"><span class="ico"><i data-ic="truck"></i></span><div><strong>Phí giao rõ ràng</strong>Theo quận/huyện, miễn phí từ mức nhất định</div></div>
+    <div class="trust-item"><span class="ico"><i data-ic="star"></i></span><div><strong>Tích điểm</strong>Mỗi đơn hoàn tất đều có điểm</div></div>
   </section>
 
   <div class="section-title"><h2>Danh mục</h2></div>
-  <div class="cat-grid">
-    <a class="cat" href="products.html"><div class="ph g1">R</div>Rau củ</a>
-    <a class="cat" href="products.html"><div class="ph g2">T</div>Thịt cá</a>
-    <a class="cat" href="products.html"><div class="ph g3">K</div>Đồ khô</a>
-    <a class="cat" href="products.html"><div class="ph g4">Q</div>Quần áo</a>
-    <a class="cat" href="products.html"><div class="ph g5">G</div>Giày dép</a>
-    <a class="cat" href="products.html"><div class="ph g6">S</div>Set quà</a>
+  <nav class="cat-grid" aria-label="Danh mục sản phẩm">
+    <a class="cat" href="products.html"><span class="ico c1"><i data-ic="leaf"></i></span>Rau củ</a>
+    <a class="cat" href="products.html"><span class="ico c2"><i data-ic="meat"></i></span>Thịt cá</a>
+    <a class="cat" href="products.html"><span class="ico c3"><i data-ic="jar"></i></span>Đồ khô</a>
+    <a class="cat" href="products.html"><span class="ico c4"><i data-ic="shirt"></i></span>Quần áo</a>
+    <a class="cat" href="products.html"><span class="ico c5"><i data-ic="shoe"></i></span>Giày dép</a>
+    <a class="cat" href="products.html"><span class="ico c6"><i data-ic="gift"></i></span>Set quà</a>
+  </nav>
+
+  <div class="section-title"><h2>Bán chạy</h2><a href="products.html">Xem tất cả</a></div>
+  <div class="p-row">
+    <article class="p-card"><span class="tag badge orange">Giảm 15%</span>
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/ca-chua-bi-1.jpg" width="1024" height="1024" alt="Cà chua bi nhiều màu trong khay" loading="lazy"><div class="name">Cà chua bi</div><div class="p-meta"><span class="badge green">Hàng cân</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>68.000đ</strong><span class="unit">/kg</span> <span class="old">80.000đ</span></div><button type="button" class="add" aria-label="Thêm Cà chua bi vào giỏ"><i data-ic="plus"></i></button></div></article>
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/ao-thun-tron-1.jpg" width="1024" height="1024" alt="Áo thun trơn cotton nhiều màu" loading="lazy"><div class="name">Áo thun trơn cotton GODMOTHER</div><div class="p-meta"><span class="badge">Nhiều size, màu</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>159.000đ</strong><span class="old">199.000đ</span></div><a class="add text" href="product-detail.html" aria-label="Chọn size và màu Áo thun trơn cotton">Chọn mua</a></div></article>
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/lavie-500-1.jpg" width="1000" height="1000" alt="Thùng 24 chai nước khoáng La Vie vị dịu nhẹ" loading="lazy"><div class="name">Nước khoáng La Vie vị dịu nhẹ 500ml</div><div class="p-meta"><span class="badge blue">Lẻ, lốc 6, thùng 24</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>6.000đ</strong><span class="unit">/chai</span></div><a class="add text" href="product-detail.html" aria-label="Chọn gói Nước khoáng La Vie">Chọn gói</a></div></article>
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/giay-gat-1.jpg" width="1024" height="1024" alt="Giày thể thao G2 Gat Shoe màu trắng be" loading="lazy"><div class="name">Giày thể thao G2 Gat Shoe sneaker trắng unisex</div><div class="p-meta"><span class="badge">Nhiều size</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>450.000đ</strong></div><a class="add text" href="product-detail.html" aria-label="Chọn size Giày G2 Gat Shoe">Chọn size</a></div></article>
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/gao-st25-1.jpg" width="1024" height="1024" alt="Túi gạo ST25 Vinaseed" loading="lazy"><div class="name">Gạo ST25 Vinaseed túi 5kg</div><div class="p-meta"><span class="badge blue">Túi 5 kg</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>185.000đ</strong></div><button type="button" class="add" aria-label="Thêm Gạo ST25 Vinaseed vào giỏ"><i data-ic="plus"></i></button></div></article>
   </div>
 
-  <div class="section-title"><h2>Bán chạy</h2><a href="products.html" class="small">Xem tất cả</a></div>
-  <div class="p-grid">
-    <a class="p-card" href="product-detail.html"><span class="tag badge orange">Giảm 15%</span><div class="ph g1">Cà</div><div class="name">Cà chua bi hữu cơ (bán theo cân)</div><div><span class="price">68.000đ/kg</span></div><span class="badge green">Hàng cân</span></a>
-    <a class="p-card" href="product-detail.html"><div class="ph g4">Áo</div><div class="name">Áo thun cotton nam cổ tròn</div><div><span class="price">159.000đ</span><span class="price-old">199.000đ</span></div><span class="badge">Nhiều size, màu</span></a>
-    <a class="p-card" href="product-detail.html"><div class="ph g3">Nư</div><div class="name">Nước khoáng 500ml</div><div><span class="price">6.000đ</span></div><span class="badge blue">Lẻ, lốc 6, thùng 24</span></a>
-    <a class="p-card" href="product-detail.html"><div class="ph g5">Gi</div><div class="name">Giày sneaker trắng unisex</div><div><span class="price">450.000đ</span></div><span class="badge">Nhiều size</span></a>
+  <div class="section-title"><h2>Set quà tặng</h2><a href="products.html">Xem tất cả</a></div>
+  <div class="p-row">
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/set-tet-1.jpg" width="1024" height="1024" alt="Hộp quà Tết xanh có túi đựng, khay ren và hoa trang trí" loading="lazy"><div class="name">Hộp quà Tết 2027 set 4 món</div><div class="p-meta"><span class="badge yellow">Set 4 món</span></div></a>
+      <div class="p-foot"><div class="p-price"><strong>390.000đ</strong></div><button type="button" class="add" aria-label="Thêm Hộp quà Tết 2027 vào giỏ"><i data-ic="plus"></i></button></div></article>
+    <article class="p-card">
+      <a class="p-link" href="product-detail.html"><img class="pimg" src="../assets/img/set-banh-que-1.jpg" width="1024" height="1024" alt="Set nguyên liệu Pepero Christmas và các que bánh đã trang trí" loading="lazy"><div class="name">Set làm bánh quy que Pepero (Nhà Bee)</div><div class="p-meta"><span class="badge yellow">6 phiên bản</span></div></a>
+      <div class="p-foot"><div class="p-price"><span class="unit">Từ</span><strong>119.000đ</strong></div><a class="add text" href="product-detail.html" aria-label="Chọn phiên bản Set làm bánh quy que Pepero">Chọn phiên bản</a></div></article>
   </div>
 
-  <div class="section-title"><h2>Set quà tặng</h2><a href="products.html" class="small">Xem tất cả</a></div>
-  <div class="p-grid">
-    <a class="p-card" href="product-detail.html"><div class="ph g6">Set</div><div class="name">Set quà Tết trái cây tuyển chọn</div><div><span class="price">390.000đ</span></div><span class="badge yellow">Set 5 món</span></a>
-    <a class="p-card" href="product-detail.html"><div class="ph g2">Set</div><div class="name">Set bữa tối gia đình</div><div><span class="price">259.000đ</span></div><span class="badge yellow">Set 4 món</span></a>
-  </div>
-
-  <div class="card" style="margin-top:22px">
-    <div class="row"><span style="color:var(--accent)">__STAR__</span><div class="grow"><strong>Tích điểm mỗi đơn hàng</strong><div class="muted small">Cứ 10.000đ được 1 điểm, dùng điểm để giảm cho đơn sau. Đăng ký tài khoản để đổi điểm.</div></div><a class="btn sm" href="register.html">Đăng ký</a></div>
-  </div>
+  <aside class="card" style="margin-top:26px;background:var(--accent-soft);border-color:#fed7aa">
+    <div class="row wrap"><span style="color:var(--accent-dark)"><i data-ic="star"></i></span><div class="grow"><strong>Tích điểm mỗi đơn hàng</strong><div class="small" style="color:#5b2a0c">Cứ 10.000đ được 1 điểm, dùng điểm để giảm cho đơn sau. Tạo tài khoản bằng số điện thoại để đổi điểm.</div></div><a class="btn sm" href="register.html">Đăng ký</a></div>
+  </aside>
 </main>
 <div id="c-footer"></div>
 <script src="../assets/shared.js"></script>
-<script>document.querySelectorAll("span").forEach(function(s){if(s.textContent==="__STAR__")s.innerHTML=ic("star")});</script>
 </body>
 </html>

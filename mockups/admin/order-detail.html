@@ -18,7 +18,7 @@
 
   <div class="notice warn small" style="margin-bottom:12px">
     Chỉ có trong bản vẽ: chọn trạng thái đơn để xem khu thao tác tương ứng.
-    <div class="chips" style="margin-top:8px"><span class="chip" data-pick="s" data-s="confirm">Chờ xác nhận</span><span class="chip on" data-pick="s" data-s="pick">Đang soạn hàng</span><span class="chip" data-pick="s" data-s="ship">Sẵn sàng giao, đang giao</span></div>
+    <div class="chips" style="margin-top:8px"><button type="button" class="chip" data-pick="s" data-s="confirm" aria-pressed="false">Chờ xác nhận</button><button type="button" class="chip on" data-pick="s" data-s="pick" aria-pressed="true">Đang soạn hàng</button><button type="button" class="chip" data-pick="s" data-s="ship" aria-pressed="false">Sẵn sàng giao, đang giao</button></div>
   </div>
 
   <div class="two-col">
@@ -27,7 +27,7 @@
       <div class="card" data-box="confirm" hidden>
         <h3>Xác nhận đơn</h3>
         <p class="small muted">Gọi khách theo số bên phải để xác nhận hàng, địa chỉ và giờ giao. Khi bấm xác nhận, hàng được giữ chỗ trong kho.</p>
-        <div class="notice danger small">Giữ chỗ không đủ: <strong>Cá hồi phi lê</strong> chỉ còn 0,6 kg, khách đặt 1 kg. Hãy báo khách hoặc sửa số lượng.</div>
+        <div class="notice danger small">Giữ chỗ không đủ: <strong>Cá hồi tươi fillet</strong> chỉ còn 0,6 kg, khách đặt 1 kg. Hãy báo khách hoặc sửa số lượng.</div>
         <div class="row wrap" style="margin-top:10px"><button class="btn">Đã gọi, xác nhận đơn</button><button class="btn danger">Hủy đơn</button></div>
         <div class="field" style="margin-top:10px"><label>Ghi chú cuộc gọi</label><textarea placeholder="Ví dụ: khách đổi địa chỉ giao"></textarea></div>
       </div>
@@ -38,11 +38,11 @@
         <div class="table-wrap"><table>
           <thead><tr><th>Sản phẩm</th><th>Đặt</th><th>Lô xuất</th><th>Cân thực tế</th><th class="num">Thành tiền</th></tr></thead>
           <tbody>
-            <tr><td>Cà chua bi hữu cơ <span class="badge green">cân</span><div class="muted small">68.000đ/kg</div></td><td>1 kg</td><td><select style="min-width:150px"><option>Lô 0128, HSD 06/12</option><option>Lô 0133, HSD 12/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="1.08" step="0.01" style="width:90px"><span>kg</span></div><span class="badge yellow">+8%</span></td><td class="num">73.440đ</td></tr>
-            <tr><td>Thịt ba chỉ heo <span class="badge green">cân</span><div class="muted small">135.000đ/kg</div></td><td>0,5 kg</td><td><select style="min-width:150px"><option>Lô 0131, HSD 05/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="0.62" step="0.01" style="width:90px"><span>kg</span></div><span class="badge red">+24%</span></td><td class="num">83.700đ</td></tr>
-            <tr><td>Nước khoáng 500ml, lốc 6</td><td>x2</td><td><select style="min-width:150px"><option>Lô 0120, HSD 03/2025</option></select></td><td class="muted">Không cân</td><td class="num">70.000đ</td></tr>
+            <tr><td>Cà chua bi, cà bi đỏ <span class="badge green">cân</span><div class="muted small">68.000đ/kg</div></td><td>1 kg</td><td><select style="min-width:150px"><option>Lô 0128, HSD 06/12</option><option>Lô 0133, HSD 12/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="1.08" step="0.01" style="width:90px"><span>kg</span></div><span class="badge yellow">+8%</span></td><td class="num">73.440đ</td></tr>
+            <tr><td>Cà chua bi, cà bi vàng <span class="badge green">cân</span><div class="muted small">68.000đ/kg</div></td><td>0,5 kg</td><td><select style="min-width:150px"><option>Lô 0131, HSD 05/12</option></select></td><td><div class="row" style="gap:6px"><input type="number" value="0.62" step="0.01" style="width:90px"><span>kg</span></div><span class="badge red">+24%</span></td><td class="num">42.160đ</td></tr>
+            <tr><td>Nước khoáng La Vie 500ml, lốc 6</td><td>x2</td><td><select style="min-width:150px"><option>Lô 0120, HSD 03/2025</option></select></td><td class="muted">Không cân</td><td class="num">70.000đ</td></tr>
           </tbody></table></div>
-        <div class="notice danger small" style="margin-top:10px"><strong>Thịt ba chỉ lệch +24% (trên 10%).</strong> Cần gọi khách đồng ý trước khi chuyển sang "Sẵn sàng giao".
+        <div class="notice danger small" style="margin-top:10px"><strong>Cà bi vàng lệch +24% (trên 10%).</strong> Cần gọi khách đồng ý trước khi chuyển sang "Sẵn sàng giao".
           <label class="check" style="margin-top:6px"><input type="checkbox"> Đã gọi khách, khách đồng ý số tiền mới</label></div>
         <div class="row wrap" style="margin-top:10px"><button class="btn">Soạn xong, sẵn sàng giao</button><button class="btn ghost">Lưu tạm</button></div>
       </div>
@@ -64,13 +64,13 @@
         <div class="table-wrap"><table>
           <thead><tr><th>Sản phẩm</th><th class="num">SL</th><th class="num">Đơn giá</th><th class="num">Thành tiền</th><th class="num admin-only">Giá vốn</th></tr></thead>
           <tbody>
-            <tr><td>Cà chua bi hữu cơ</td><td class="num">1,08 kg</td><td class="num">68.000đ</td><td class="num">73.440đ</td><td class="num admin-only">50.000đ</td></tr>
-            <tr><td>Thịt ba chỉ heo</td><td class="num">0,62 kg</td><td class="num">135.000đ</td><td class="num">83.700đ</td><td class="num admin-only">62.000đ</td></tr>
-            <tr><td>Nước khoáng 500ml, lốc 6</td><td class="num">2</td><td class="num">35.000đ</td><td class="num">70.000đ</td><td class="num admin-only">52.000đ</td></tr>
+            <tr><td>Cà chua bi, cà bi đỏ</td><td class="num">1,08 kg</td><td class="num">68.000đ</td><td class="num">73.440đ</td><td class="num admin-only">50.000đ</td></tr>
+            <tr><td>Cà chua bi, cà bi vàng</td><td class="num">0,62 kg</td><td class="num">68.000đ</td><td class="num">42.160đ</td><td class="num admin-only">29.000đ</td></tr>
+            <tr><td>Nước khoáng La Vie 500ml, lốc 6</td><td class="num">2</td><td class="num">35.000đ</td><td class="num">70.000đ</td><td class="num admin-only">52.000đ</td></tr>
             <tr><td>Phí giao hàng (Thủ Đức)</td><td class="num"></td><td class="num"></td><td class="num">30.000đ</td><td class="num admin-only"></td></tr>
           </tbody></table></div>
-        <div class="sum-row total"><span>Tổng cộng (COD)</span><span class="price">257.140đ</span></div>
-        <div class="sum-row admin-only"><span class="muted">Lợi nhuận gộp ước tính (theo giá vốn lô đã xuất)</span><strong class="up">63.140đ</strong></div>
+        <div class="sum-row total"><span>Tổng cộng (COD)</span><span class="price">215.600đ</span></div>
+        <div class="sum-row admin-only"><span class="muted">Lợi nhuận gộp ước tính (theo giá vốn lô đã xuất)</span><strong class="up">54.600đ</strong></div>
         <div class="hint staff-note hidden">Giá vốn và lợi nhuận chỉ Quản trị viên xem.</div>
       </div>
     </div>

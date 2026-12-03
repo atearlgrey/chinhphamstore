@@ -8,54 +8,85 @@
 </head>
 <body data-active="cart">
 <div id="c-header"></div>
-<main class="c-main">
-  <h1>Giỏ hàng (3)</h1>
-  <div class="two-col">
-    <div class="card">
-      <div class="cart-line">
-        <div class="ph md g4">Áo</div>
-        <div class="grow">
-          <strong>Áo thun cotton nam cổ tròn</strong>
-          <div class="muted small">Trắng, size M</div>
-          <div class="row between" style="margin-top:6px"><div class="qty"><button>-</button><span>2</span><button>+</button></div><span class="price">318.000đ</span></div>
-          <a class="small" href="#" style="color:var(--danger)">Xóa</a>
-        </div>
-      </div>
-      <div class="cart-line">
-        <div class="ph md g1">Cà</div>
-        <div class="grow">
-          <strong>Cà chua bi hữu cơ</strong> <span class="badge green">Hàng cân</span>
-          <div class="muted small">Khối lượng dự kiến 1 kg. Tính tiền theo số cân thực tế.</div>
-          <div class="row between" style="margin-top:6px"><div class="qty"><button>-</button><span>1 kg</span><button>+</button></div><span><span class="muted small">Tạm tính </span><span class="price">68.000đ</span></span></div>
-          <a class="small" href="#" style="color:var(--danger)">Xóa</a>
-        </div>
-      </div>
-      <div class="cart-line">
-        <div class="ph md g3">Nư</div>
-        <div class="grow">
-          <strong>Nước khoáng 500ml</strong>
-          <div class="muted small">Lốc 6 chai</div>
-          <div class="row between" style="margin-top:6px"><div class="qty"><button>-</button><span>1</span><button>+</button></div><span class="price">35.000đ</span></div>
-          <a class="small" href="#" style="color:var(--danger)">Xóa</a>
-        </div>
-      </div>
-    </div>
+<main class="c-main has-cta">
+  <div class="row between wrap" style="margin-bottom:10px">
+    <h1 style="margin:0">Giỏ hàng <span class="muted" style="font-weight:500">(3 sản phẩm)</span></h1>
+    <div class="chips" role="group" aria-label="Trạng thái demo"><button type="button" class="chip on" data-pick="cs" aria-pressed="true" id="cs-full">Demo: có hàng</button><button type="button" class="chip" data-pick="cs" aria-pressed="false" id="cs-empty">Demo: giỏ trống</button></div>
+  </div>
 
-    <div>
-      <div class="card">
-        <h3>Tóm tắt đơn hàng</h3>
+  <div class="two-col" id="full">
+    <section aria-label="Sản phẩm trong giỏ">
+      <div class="card" style="padding:4px 16px">
+        <div class="cart-line">
+          <img class="pimg" src="../assets/img/ao-thun-tron-1.jpg" width="76" height="76" style="width:76px;height:76px;flex:none" alt="" loading="lazy">
+          <div class="grow">
+            <a href="product-detail.html" style="color:var(--text);font-weight:600">Áo thun trơn cotton GODMOTHER</a>
+            <div class="muted small">Trắng, size M</div>
+            <div class="row between wrap" style="margin-top:8px">
+              <div class="qty" role="group" aria-label="Số lượng Áo thun trơn cotton"><button type="button" aria-label="Giảm số lượng">&minus;</button><span>2</span><button type="button" aria-label="Tăng số lượng">+</button></div>
+              <span class="price">318.000đ</span>
+            </div>
+            <button type="button" class="link-btn"><i data-ic="trash"></i>Xóa<span class="sr-only"> Áo thun trơn cotton</span></button>
+          </div>
+        </div>
+        <div class="cart-line">
+          <img class="pimg" src="../assets/img/ca-chua-bi-1.jpg" width="76" height="76" style="width:76px;height:76px;flex:none" alt="" loading="lazy">
+          <div class="grow">
+            <a href="product-detail.html" style="color:var(--text);font-weight:600">Cà chua bi</a> <span class="badge green">Hàng cân</span>
+            <div class="muted small">Cà bi đỏ. Dự kiến 1 kg, tính tiền theo số cân thực tế.</div>
+            <div class="row between wrap" style="margin-top:8px">
+              <div class="qty" role="group" aria-label="Khối lượng Cà chua bi"><button type="button" aria-label="Giảm 0,5 kg">&minus;</button><span>1 kg</span><button type="button" aria-label="Tăng 0,5 kg">+</button></div>
+              <span><span class="muted small">Tạm tính </span><span class="price">68.000đ</span></span>
+            </div>
+            <button type="button" class="link-btn"><i data-ic="trash"></i>Xóa<span class="sr-only"> Cà chua bi</span></button>
+          </div>
+        </div>
+        <div class="cart-line">
+          <img class="pimg" src="../assets/img/lavie-500-1.jpg" width="76" height="76" style="width:76px;height:76px;flex:none" alt="" loading="lazy">
+          <div class="grow">
+            <a href="product-detail.html" style="color:var(--text);font-weight:600">Nước khoáng La Vie 500ml</a>
+            <div class="muted small">Lốc 6 chai</div>
+            <div class="row between wrap" style="margin-top:8px">
+              <div class="qty" role="group" aria-label="Số lượng Nước khoáng"><button type="button" aria-label="Giảm số lượng">&minus;</button><span>1</span><button type="button" aria-label="Tăng số lượng">+</button></div>
+              <span class="price">35.000đ</span>
+            </div>
+            <button type="button" class="link-btn"><i data-ic="trash"></i>Xóa<span class="sr-only"> Nước khoáng</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="card sticky-side">
+        <h2 style="font-size:1.05rem">Tóm tắt đơn hàng</h2>
         <div class="sum-row"><span>Tạm tính hàng</span><span>421.000đ</span></div>
         <div class="sum-row"><span>Phí giao hàng</span><span class="muted">Tính ở bước sau</span></div>
         <div class="sum-row total"><span>Tạm tính</span><span class="price">421.000đ</span></div>
-        <div class="notice warn small" style="margin-top:8px">Đơn có hàng cân nên tổng tiền cuối có thể thay đổi sau khi cân.</div>
-        <div class="notice ok small" style="margin-top:8px">Đơn này tích khoảng 42 điểm khi hoàn tất (cần số điện thoại).</div>
-        <a class="btn accent block" style="margin-top:12px" href="checkout.html">Tiến hành đặt hàng</a>
+        <div class="notice warn small" style="margin-top:10px">Đơn có hàng cân nên tổng tiền cuối có thể thay đổi sau khi cân.</div>
+        <div class="notice ok small" style="margin-top:8px">Đơn này tích khoảng 42 điểm khi hoàn tất.</div>
+        <a class="btn accent block d-only flex" style="margin-top:14px" href="checkout.html">Tiến hành đặt hàng</a>
         <a class="btn ghost block" style="margin-top:8px" href="products.html">Tiếp tục mua</a>
       </div>
-    </div>
+    </aside>
+  </div>
+
+  <div class="card empty" id="empty" hidden>
+    <div class="ico"><i data-ic="cart"></i></div>
+    <h2>Giỏ hàng đang trống</h2>
+    <p class="muted">Chọn vài món rồi quay lại đây để đặt hàng. Không cần tài khoản.</p>
+    <a class="btn" href="products.html">Bắt đầu mua sắm</a>
   </div>
 </main>
+
+<div class="sticky-cta m-only" id="cta" role="region" aria-label="Thanh toán">
+  <div class="tot"><div class="k">Tạm tính</div><div class="v">421.000đ</div></div>
+  <a class="btn accent grow" href="checkout.html">Đặt hàng</a>
+</div>
 <div id="c-footer"></div>
 <script src="../assets/shared.js"></script>
+<script>
+document.getElementById("cs-full").addEventListener("click", function () { full.hidden = false; empty.hidden = true; cta.hidden = false; });
+document.getElementById("cs-empty").addEventListener("click", function () { full.hidden = true; empty.hidden = false; cta.hidden = true; });
+</script>
 </body>
 </html>

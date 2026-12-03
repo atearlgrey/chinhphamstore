@@ -8,71 +8,107 @@
 </head>
 <body data-active="cart">
 <div id="c-header"></div>
-<main class="c-main">
+<main class="c-main has-cta">
   <div class="crumbs"><a href="cart.html">Giỏ hàng</a> / Đặt hàng</div>
   <h1>Đặt hàng</h1>
 
   <div class="notice warn small" style="margin-bottom:12px">
-    Chỉ có trong bản vẽ: xem hai trạng thái của trang.
-    <div class="chips" style="margin-top:8px"><span class="chip on" data-pick="mode" id="m-guest">Khách chưa đăng nhập</span><span class="chip" data-pick="mode" id="m-acc">Đã đăng nhập</span></div>
+    Chỉ có trong bản vẽ: xem các trạng thái của trang.
+    <div class="chips" role="group" aria-label="Trạng thái demo" style="margin-top:6px">
+      <button type="button" class="chip on" data-pick="mode" id="m-guest" aria-pressed="true">Khách chưa đăng nhập</button>
+      <button type="button" class="chip" data-pick="mode" id="m-acc" aria-pressed="false">Đã đăng nhập</button>
+      <button type="button" class="chip" data-pick="mode" id="m-err" aria-pressed="false">Có lỗi nhập liệu</button>
+    </div>
   </div>
 
-  <div class="two-col">
-    <div>
-      <div class="card" id="loginHint">
-        <div class="row"><div class="grow"><strong>Bạn có tài khoản?</strong><div class="muted small">Đăng nhập để dùng điểm tích lũy và xem lại đơn hàng. Hoặc cứ đặt hàng bên dưới, không cần đăng ký.</div></div><a class="btn ghost sm" href="login.html">Đăng nhập</a></div>
-      </div>
-
-      <div class="card">
-        <h3>Thông tin nhận hàng</h3>
-        <div class="field"><label for="n">Họ và tên</label><input id="n" type="text" placeholder="Nguyễn Văn A"></div>
-        <div class="field"><label for="p">Số điện thoại</label><input id="p" type="tel" placeholder="09xx xxx xxx"><div class="hint">Cửa hàng sẽ gọi số này để xác nhận đơn trước khi giao.</div></div>
-        <div class="grid2">
-          <div class="field"><label for="d">Quận/Huyện</label><select id="d"><option>Chọn quận/huyện</option><option>Quận 1</option><option>Quận 3</option><option>Quận Bình Thạnh</option><option>Thành phố Thủ Đức</option></select></div>
-          <div class="field"><label for="w">Phường/Xã</label><select id="w"><option>Chọn phường/xã</option></select></div>
-        </div>
-        <div class="field"><label for="a">Địa chỉ chi tiết</label><input id="a" type="text" placeholder="Số nhà, tên đường"></div>
-        <div class="field"><label for="note">Ghi chú (không bắt buộc)</label><textarea id="note" placeholder="Ví dụ: gọi trước khi giao"></textarea></div>
-      </div>
-
-      <div class="card">
-        <h3>Phương thức thanh toán</h3>
-        <label class="opt on" data-pick="pay"><input type="radio" name="pay" checked><span class="grow"><strong>Thanh toán khi nhận hàng (COD)</strong><br><span class="muted small">Trả tiền mặt cho người giao. Đơn có hàng cân sẽ tính theo số cân thực tế.</span></span></label>
-        <label class="opt" data-pick="pay"><input type="radio" name="pay"><span class="grow"><strong>Chuyển khoản online (QR)</strong> <span class="badge blue">Giai đoạn 2</span><br><span class="muted small">Quét mã QR để chuyển khoản. Đơn có hàng cân: cửa hàng gửi mã QR đúng số tiền sau khi cân.</span></span></label>
-      </div>
-
-      <div class="card" id="pointBox" style="display:none">
-        <h3>Dùng điểm tích lũy <span class="badge yellow">Giai đoạn 3</span></h3>
-        <div class="row between"><span>Bạn có <strong>1.250 điểm</strong> (tương đương 1.250.000đ)</span></div>
-        <label class="check" style="margin-top:8px"><input type="checkbox"> Dùng 200 điểm, giảm 200.000đ (tối đa 50% giá trị đơn)</label>
-      </div>
-
-      <div class="card">
-        <label class="check"><input type="checkbox"><span>Tôi đồng ý để Chính Phạm Store lưu và sử dụng họ tên, số điện thoại, địa chỉ của tôi để xử lý đơn hàng và liên hệ giao hàng. Xem <a href="privacy.html">Chính sách bảo mật</a>.</span></label>
-      </div>
+  <!-- Tóm tắt thu gọn (mobile) -->
+  <details class="acc m-only" style="margin-bottom:12px">
+    <summary><span>Đơn hàng (3 sản phẩm)</span><span class="price">441.000đ</span></summary>
+    <div class="in">
+      <div class="sum-row small"><span>Áo thun trơn cotton, Trắng M x2</span><span>318.000đ</span></div>
+      <div class="sum-row small"><span>Cà chua bi (dự kiến 1 kg)</span><span>~68.000đ</span></div>
+      <div class="sum-row small"><span>Nước khoáng La Vie, lốc 6</span><span>35.000đ</span></div>
+      <div class="sum-row small"><span>Phí giao hàng (Quận 1)</span><span>20.000đ</span></div>
     </div>
+  </details>
 
-    <div>
-      <div class="card">
-        <h3>Đơn hàng của bạn</h3>
-        <div class="cart-line"><div class="ph sm g4">Áo</div><div class="grow small">Áo thun cotton, Trắng M<br><span class="muted">x2</span></div><span class="small">318.000đ</span></div>
-        <div class="cart-line"><div class="ph sm g1">Cà</div><div class="grow small">Cà chua bi hữu cơ <span class="badge green">cân</span><br><span class="muted">dự kiến 1 kg</span></div><span class="small">~68.000đ</span></div>
-        <div class="cart-line"><div class="ph sm g3">Nư</div><div class="grow small">Nước khoáng, lốc 6<br><span class="muted">x1</span></div><span class="small">35.000đ</span></div>
+  <div class="two-col">
+    <form id="orderForm" novalidate onsubmit="return false">
+      <div class="notice danger" id="errSummary" role="alert" tabindex="-1" hidden style="margin-bottom:12px">
+        <strong>Cần sửa 2 chỗ trước khi đặt hàng:</strong>
+        <ul style="margin:6px 0 0;padding-left:18px"><li><a href="#p">Số điện thoại chưa đúng</a></li><li><a href="#consent">Bạn cần đồng ý để cửa hàng lưu thông tin</a></li></ul>
+      </div>
+
+      <div class="card" id="loginHint">
+        <div class="row wrap"><div class="grow"><strong>Bạn có tài khoản?</strong><div class="muted small">Đăng nhập để dùng điểm và xem lại đơn. Hoặc cứ đặt hàng bên dưới, không cần đăng ký.</div></div><a class="btn ghost sm" href="login.html">Đăng nhập</a></div>
+      </div>
+
+      <section class="card" aria-labelledby="h1">
+        <div class="step-h"><span class="n" aria-hidden="true">1</span><h2 id="h1">Thông tin nhận hàng</h2></div>
+        <div class="field"><label for="n">Họ và tên<span class="req" aria-hidden="true">*</span></label><input id="n" type="text" autocomplete="name" required placeholder="Nguyễn Văn A"></div>
+        <div class="field" id="pField"><label for="p">Số điện thoại<span class="req" aria-hidden="true">*</span></label><input id="p" type="tel" inputmode="tel" autocomplete="tel" required placeholder="09xx xxx xxx" aria-describedby="p-hint"><div class="hint" id="p-hint">Cửa hàng gọi số này để xác nhận đơn trước khi giao.</div><div class="err-msg" id="p-err" hidden><i data-ic="shield"></i><span>Số điện thoại phải có 10 số, bắt đầu bằng 0. Ví dụ: 0912345678.</span></div></div>
+        <div class="grid2">
+          <div class="field"><label for="d">Quận/Huyện<span class="req" aria-hidden="true">*</span></label><select id="d" required><option>Chọn quận/huyện</option><option>Quận 1</option><option>Quận 3</option><option>Quận Bình Thạnh</option><option>Thành phố Thủ Đức</option></select></div>
+          <div class="field"><label for="w">Phường/Xã<span class="req" aria-hidden="true">*</span></label><select id="w" required><option>Chọn phường/xã</option></select></div>
+        </div>
+        <div class="field"><label for="a">Địa chỉ chi tiết<span class="req" aria-hidden="true">*</span></label><input id="a" type="text" autocomplete="address-line1" required placeholder="Số nhà, tên đường"></div>
+        <div class="field" style="margin:0"><label for="note">Ghi chú (không bắt buộc)</label><textarea id="note" placeholder="Ví dụ: gọi trước khi giao"></textarea></div>
+      </section>
+
+      <section class="card" aria-labelledby="h2">
+        <div class="step-h"><span class="n" aria-hidden="true">2</span><h2 id="h2">Phương thức thanh toán</h2></div>
+        <div role="radiogroup" aria-labelledby="h2">
+          <label class="opt on" data-pick="pay"><input type="radio" name="pay" checked><span class="grow"><strong>Thanh toán khi nhận hàng (COD)</strong><br><span class="muted small">Trả tiền mặt cho người giao. Đơn có hàng cân tính theo số cân thực tế.</span></span></label>
+          <label class="opt" data-pick="pay"><input type="radio" name="pay"><span class="grow"><strong>Chuyển khoản online (QR)</strong> <span class="badge blue">Giai đoạn 2</span><br><span class="muted small">Quét mã QR để chuyển khoản. Đơn có hàng cân: cửa hàng gửi mã QR đúng số tiền sau khi cân.</span></span></label>
+        </div>
+      </section>
+
+      <section class="card" id="pointBox" hidden aria-labelledby="h3">
+        <div class="step-h"><span class="n" aria-hidden="true">3</span><h2 id="h3">Dùng điểm tích lũy <span class="badge yellow">Giai đoạn 3</span></h2></div>
+        <div>Bạn có <strong>1.250 điểm</strong> (tương đương 1.250.000đ).</div>
+        <label class="check" style="margin-top:6px"><input type="checkbox"> Dùng 200 điểm, giảm 200.000đ (tối đa 50% giá trị đơn)</label>
+      </section>
+
+      <div class="card" id="consentCard">
+        <label class="check" for="consent"><input type="checkbox" id="consent" required><span>Tôi đồng ý để Chính Phạm Store lưu và sử dụng họ tên, số điện thoại, địa chỉ của tôi để xử lý đơn hàng và liên hệ giao hàng. Xem <a href="privacy.html">Chính sách bảo mật</a>.</span></label>
+        <div class="err-msg" id="c-err" hidden><i data-ic="shield"></i><span>Cần đồng ý mới đặt hàng được.</span></div>
+      </div>
+    </form>
+
+    <aside class="d-only">
+      <div class="card sticky-side">
+        <h2 style="font-size:1.05rem">Đơn hàng của bạn</h2>
+        <div class="cart-line"><img class="pimg" src="../assets/img/ao-thun-tron-1.jpg" width="56" height="56" style="width:56px;height:56px;flex:none" alt="" loading="lazy"><div class="grow small">Áo thun trơn cotton, Trắng M<br><span class="muted">x2</span></div><span class="small">318.000đ</span></div>
+        <div class="cart-line"><img class="pimg" src="../assets/img/ca-chua-bi-1.jpg" width="56" height="56" style="width:56px;height:56px;flex:none" alt="" loading="lazy"><div class="grow small">Cà chua bi <span class="badge green">cân</span><br><span class="muted">dự kiến 1 kg</span></div><span class="small">~68.000đ</span></div>
+        <div class="cart-line"><img class="pimg" src="../assets/img/lavie-500-1.jpg" width="56" height="56" style="width:56px;height:56px;flex:none" alt="" loading="lazy"><div class="grow small">Nước khoáng La Vie, lốc 6<br><span class="muted">x1</span></div><span class="small">35.000đ</span></div>
         <div class="sum-row"><span>Tạm tính hàng</span><span>421.000đ</span></div>
         <div class="sum-row"><span>Phí giao hàng (Quận 1)</span><span>20.000đ</span></div>
         <div class="sum-row total"><span>Tổng tạm tính</span><span class="price">441.000đ</span></div>
-        <div class="hint">Tổng tiền cuối cùng chốt sau khi cân hàng.</div>
+        <div class="hint">Tổng tiền cuối chốt sau khi cân hàng.</div>
         <a class="btn accent block" style="margin-top:12px" href="order-success.html">Đặt hàng</a>
         <div class="hint center">Đặt xong, cửa hàng sẽ gọi xác nhận trước khi chuẩn bị hàng.</div>
       </div>
-    </div>
+    </aside>
   </div>
 </main>
+
+<div class="sticky-cta m-only" role="region" aria-label="Đặt hàng">
+  <div class="tot"><div class="k">Tổng tạm tính</div><div class="v">441.000đ</div></div>
+  <a class="btn accent grow" href="order-success.html">Đặt hàng</a>
+</div>
 <div id="c-footer"></div>
 <script src="../assets/shared.js"></script>
 <script>
-document.getElementById("m-guest").onclick=function(){document.getElementById("loginHint").style.display="";document.getElementById("pointBox").style.display="none"};
-document.getElementById("m-acc").onclick=function(){document.getElementById("loginHint").style.display="none";document.getElementById("pointBox").style.display=""};
+function setErr(on) {
+  errSummary.hidden = !on; document.getElementById("p-err").hidden = !on; document.getElementById("c-err").hidden = !on;
+  pField.classList.toggle("err", on);
+  var p = document.getElementById("p"); p.setAttribute("aria-invalid", on ? "true" : "false");
+  p.setAttribute("aria-describedby", on ? "p-hint p-err" : "p-hint");
+  if (on) errSummary.focus();
+}
+document.getElementById("m-guest").onclick = function () { loginHint.hidden = false; pointBox.hidden = true; setErr(false); };
+document.getElementById("m-acc").onclick = function () { loginHint.hidden = true; pointBox.hidden = false; setErr(false); };
+document.getElementById("m-err").onclick = function () { loginHint.hidden = false; pointBox.hidden = true; setErr(true); };
 </script>
 </body>
 </html>

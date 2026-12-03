@@ -24,49 +24,73 @@
     phone: '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/>',
     scale: '<path d="M12 3v18M5 21h14M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>',
     cog: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
-    list: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'
+    list: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+    leaf: '<path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15"/><path d="M5 19l8-8"/>',
+    meat: '<path d="M15 3a6 6 0 013 11l-3 3-8-8zM8 9l-4 4a2 2 0 003 3l1-1"/><path d="M6 19l-2 2"/>',
+    jar: '<path d="M7 3h10v3H7zM6 6h12v15H6z"/><path d="M6 11h12M6 16h12"/>',
+    shirt: '<path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 01-8 0z"/>',
+    shoe: '<path d="M3 17v-5l5-1 3 3h4l6 2v4H3z"/><path d="M8 11l1 2"/>',
+    filter: '<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',
+    trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    heart: '<path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.7A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/>',
+    chevron: '<path d="M9 6l6 6-6 6"/>'
   };
   function ic(n, extra) {
-    return '<svg class="ic ' + (extra || '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (PATHS[n] || '') + '</svg>';
+    return '<svg class="ic ' + (extra || '') + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (PATHS[n] || '') + '</svg>';
   }
   window.ic = ic;
+  function fillIcons() {
+    document.querySelectorAll("i[data-ic]").forEach(function (el) {
+      el.outerHTML = ic(el.getAttribute("data-ic"));
+    });
+  }
 
   var body = document.body;
   var active = body.getAttribute("data-active") || "";
-  var root = body.getAttribute("data-root") || "..";
-
   function on(k) { return active === k ? "on" : ""; }
+  function cur(k) { return active === k ? ' aria-current="page"' : ""; }
+
+  /* Skip link + id cho vùng nội dung chính */
+  var mainEl = document.querySelector(".c-main, .a-main");
+  if (mainEl && !mainEl.id) mainEl.id = "main";
+  var isCustomer = !!document.getElementById("c-header");
+  var pre = (isCustomer ? '<div class="demo-bar">Bản vẽ giao diện - dữ liệu mẫu</div>' : "") +
+    (mainEl ? '<a class="skip" href="#main">Bỏ qua, đến nội dung chính</a>' : "");
+  if (pre) body.insertAdjacentHTML("afterbegin", pre);
 
   /* ---------- Khách hàng ---------- */
   var ch = document.getElementById("c-header");
   if (ch) {
     ch.outerHTML =
       '<header class="c-header"><div class="bar">' +
-      '<a class="c-logo" href="home.html"><span class="mark">CP</span><span>' + STORE + '</span></a>' +
-      '<form class="c-search" onsubmit="location.href=\'products.html\';return false">' + ic("search") +
-      '<input type="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm"></form>' +
-      '<a class="icon-btn" href="track-order.html">' + ic("truck") + ' Tra cứu đơn</a>' +
-      '<a class="icon-btn" href="cart.html">' + ic("cart") + ' Giỏ hàng<span class="count">3</span></a>' +
-      '<a class="icon-btn" href="login.html">' + ic("user") + ' Đăng nhập</a>' +
+      '<a class="c-logo" href="home.html" aria-label="' + STORE + ', về trang chủ"><span class="mark" aria-hidden="true">CP</span><span>' + STORE + '</span></a>' +
+      '<div class="c-actions">' +
+      '<a class="icon-btn hide-m" href="track-order.html">' + ic("truck") + '<span class="label">Tra cứu đơn</span></a>' +
+      '<a class="icon-btn" href="cart.html" aria-label="Giỏ hàng, 3 sản phẩm">' + ic("cart") + '<span class="label">Giỏ hàng</span><span class="count" aria-hidden="true">3</span></a>' +
+      '<a class="icon-btn hide-m" href="login.html">' + ic("user") + '<span class="label">Đăng nhập</span></a>' +
+      '</div>' +
+      '<form class="c-search" role="search" onsubmit="location.href=\'products.html\';return false">' + ic("search") +
+      '<label class="sr-only" for="q">Tìm sản phẩm</label><input id="q" type="search" placeholder="Tìm rau, thịt, áo, giày..." autocomplete="off"></form>' +
       '</div></header>' +
-      '<div class="c-nav-desktop"><div class="in">' +
+      '<nav class="c-nav-desktop" aria-label="Danh mục"><div class="in">' +
       '<a href="products.html">Tất cả sản phẩm</a><a href="products.html">Thực phẩm</a><a href="products.html">Quần áo</a>' +
-      '<a href="products.html">Giày dép</a><a href="products.html">Set quà</a></div></div>';
+      '<a href="products.html">Giày dép</a><a href="products.html">Set quà</a></div></nav>';
   }
   var cf = document.getElementById("c-footer");
   if (cf) {
     cf.outerHTML =
       '<footer class="c-footer"><div class="in">' +
-      '<div><strong style="color:#fff">' + STORE + '</strong><br>Địa chỉ cửa hàng: (điền sau)<br>Hotline: (điền sau)<br>Giờ làm việc: (điền sau)</div>' +
-      '<div><strong style="color:#fff">Hỗ trợ</strong><br><a href="track-order.html">Tra cứu đơn hàng</a><br><a href="privacy.html">Chính sách bảo mật</a></div>' +
-      '<div><strong style="color:#fff">Tài khoản</strong><br><a href="login.html">Đăng nhập</a><br><a href="register.html">Đăng ký</a></div>' +
+      '<div><strong>' + STORE + '</strong><br>Địa chỉ cửa hàng: (điền sau)<br>Hotline: (điền sau)<br>Giờ làm việc: (điền sau)</div>' +
+      '<div><strong>Hỗ trợ</strong><br><a href="track-order.html">Tra cứu đơn hàng</a><br><a href="privacy.html">Chính sách bảo mật</a></div>' +
+      '<div><strong>Tài khoản</strong><br><a href="login.html">Đăng nhập</a><br><a href="register.html">Đăng ký</a></div>' +
       '</div></footer>' +
       '<nav class="bottom-nav" aria-label="Điều hướng chính">' +
-      '<a class="' + on("home") + '" href="home.html">' + ic("home") + 'Trang chủ</a>' +
-      '<a class="' + on("products") + '" href="products.html">' + ic("grid") + 'Sản phẩm</a>' +
-      '<a class="' + on("cart") + '" href="cart.html">' + ic("cart") + 'Giỏ hàng<span class="count">3</span></a>' +
-      '<a class="' + on("account") + '" href="account.html">' + ic("user") + 'Tài khoản</a>' +
-      '</nav><div class="demo-tag">Bản vẽ giao diện - dữ liệu mẫu</div>';
+      '<a class="' + on("home") + '" href="home.html"' + cur("home") + '>' + ic("home") + 'Trang chủ</a>' +
+      '<a class="' + on("products") + '" href="products.html"' + cur("products") + '>' + ic("grid") + 'Sản phẩm</a>' +
+      '<a class="' + on("cart") + '" href="cart.html"' + cur("cart") + '>' + ic("cart") + 'Giỏ hàng<span class="count" aria-hidden="true">3</span><span class="sr-only">, 3 sản phẩm</span></a>' +
+      '<a class="' + on("account") + '" href="account.html"' + cur("account") + '>' + ic("user") + 'Tài khoản</a>' +
+      '</nav>';
   }
 
   /* ---------- Quản trị ---------- */
@@ -92,13 +116,13 @@
     var nav = items.map(function (i) {
       if (i[0] === "grp") return '<div class="grp">' + i[1] + '</div>';
       var cls = (active === i[0] ? "on" : "") + (i[4] === "admin" ? " admin-only" : "");
-      return '<a class="' + cls + '" href="' + i[1] + '">' + ic(i[2]) + i[3] + '</a>';
+      return '<a class="' + cls + '" href="' + i[1] + '"' + cur(i[0]) + '>' + ic(i[2]) + i[3] + '</a>';
     }).join("");
-    side.outerHTML = '<aside class="a-side"><div class="brand"><span class="mark">CP</span>' + STORE + '</div><nav>' + nav + '</nav></aside>';
+    side.outerHTML = '<aside class="a-side"><div class="brand"><span class="mark" aria-hidden="true">CP</span>' + STORE + '</div><nav aria-label="Menu quản trị">' + nav + '</nav></aside>';
     var top = document.getElementById("a-top");
     if (top) {
       top.outerHTML = '<div class="a-top"><span class="muted small">Trang quản trị</span>' +
-        '<div class="role-sw"><span>Đăng nhập với vai trò:</span><select id="roleSel" aria-label="Vai trò"><option value="admin">Quản trị viên</option><option value="staff">Nhân viên bán hàng</option></select>' +
+        '<div class="role-sw"><label for="roleSel" style="margin:0;font-weight:400">Vai trò:</label><select id="roleSel"><option value="admin">Quản trị viên</option><option value="staff">Nhân viên bán hàng</option></select>' +
         '<a class="btn ghost sm" href="login.html">' + ic("out") + 'Thoát</a></div></div>';
       var sel = document.getElementById("roleSel");
       sel.value = role;
@@ -118,13 +142,19 @@
     }
   }
 
-  /* Chọn nhanh (chip, option, tab giả) cho bản vẽ */
+  fillIcons();
+
+  /* Chọn nhanh (chip, ô màu, option) cho bản vẽ: cập nhật cả trạng thái đọc được bởi trình đọc màn hình */
   document.addEventListener("click", function (e) {
     var chip = e.target.closest("[data-pick]");
-    if (chip) {
+    if (chip && !chip.classList.contains("off")) {
       var g = chip.getAttribute("data-pick");
-      document.querySelectorAll('[data-pick="' + g + '"]').forEach(function (x) { x.classList.remove("on"); });
+      document.querySelectorAll('[data-pick="' + g + '"]').forEach(function (x) {
+        x.classList.remove("on");
+        if (x.hasAttribute("aria-pressed")) x.setAttribute("aria-pressed", "false");
+      });
       chip.classList.add("on");
+      if (chip.hasAttribute("aria-pressed")) chip.setAttribute("aria-pressed", "true");
       var inp = chip.querySelector("input[type=radio]");
       if (inp) inp.checked = true;
     }
