@@ -1,0 +1,30 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const test = require("node:test");
+const vm = require("node:vm");
+
+const sharedScript = fs.readFileSync(
+  path.join(__dirname, "../mockups/assets/shared.js"),
+  "utf8"
+);
+
+test("customer footer renders the store address", () => {
+  const footer = {};
+  const document = {
+    body: {
+      getAttribute: () => "",
+      hasAttribute: () => false,
+      insertAdjacentHTML: () => {},
+    },
+    documentElement: { setAttribute: () => {} },
+    getElementById: (id) => (id === "c-footer" ? footer : null),
+    querySelector: () => null,
+    querySelectorAll: () => [],
+    addEventListener: () => {},
+  };
+
+  vm.runInNewContext(sharedScript, { document, window: {} });
+
+  assert.match(footer.outerHTML, /Địa chỉ cửa hàng: Cổng làng Phú Đô/);
+});
