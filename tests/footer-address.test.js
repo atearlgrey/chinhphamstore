@@ -9,7 +9,7 @@ const sharedScript = fs.readFileSync(
   "utf8"
 );
 
-test("customer footer renders the store address", () => {
+test("customer footer renders the store address and working hours", () => {
   const footer = {};
   const document = {
     body: {
@@ -27,4 +27,6 @@ test("customer footer renders the store address", () => {
   vm.runInNewContext(sharedScript, { document, window: {} });
 
   assert.match(footer.outerHTML, /Địa chỉ cửa hàng: Cổng làng Phú Đô/);
+  assert.match(footer.outerHTML, /Giờ làm việc: 08:00 - 23:00/);
+  assert.doesNotMatch(footer.outerHTML, /Giờ làm việc: \(điền sau\)/);
 });
