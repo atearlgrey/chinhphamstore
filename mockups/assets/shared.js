@@ -81,7 +81,7 @@
   if (cf) {
     cf.outerHTML =
       '<footer class="c-footer"><div class="in">' +
-      '<div><strong>' + STORE + '</strong><ul><li>Địa chỉ cửa hàng: (điền sau)</li><li>Hotline: (điền sau)</li><li>Giờ làm việc: (điền sau)</li></ul></div>' +
+      '<div><strong>' + STORE + '</strong><ul><li>Địa chỉ cửa hàng: Cổng làng Phú Đô</li><li>Hotline: (điền sau)</li><li>Giờ làm việc: (điền sau)</li></ul></div>' +
       '<div><strong>Hỗ trợ</strong><ul><li><a href="track-order.html">Tra cứu đơn hàng</a></li><li><a href="privacy.html">Chính sách bảo mật</a></li></ul></div>' +
       '<div><strong>Tài khoản</strong><ul><li><a href="login.html">Đăng nhập</a></li><li><a href="register.html">Đăng ký</a></li></ul></div>' +
       '</div></footer>' +
