@@ -20,14 +20,15 @@ test("customer home starts with categories and omits the hero and trust blocks",
   );
 });
 
-test("customer home keeps category links, product sections, and the points signup CTA", () => {
+test("customer home keeps category links and the points signup CTA while omitting product sections", () => {
   const categoryNav = homePage.match(
     /<nav class="cat-grid" aria-label="Danh mục sản phẩm">([\s\S]*?)<\/nav>/
   );
 
   assert.ok(categoryNav);
   assert.equal((categoryNav[1].match(/href="products\.html"/g) || []).length, 6);
-  assert.ok(homePage.indexOf("Danh mục") < homePage.indexOf("Bán chạy"));
-  assert.ok(homePage.indexOf("Danh mục") < homePage.indexOf("Set quà tặng"));
+  assert.match(categoryNav[1], />Set quà<\/a>/);
+  assert.doesNotMatch(homePage, /Bán chạy|Set quà tặng/);
+  assert.doesNotMatch(homePage, /ca-chua-bi-1\.jpg|ao-thun-tron-1\.jpg|lavie-500-1\.jpg|giay-gat-1\.jpg|gao-st25-1\.jpg|set-tet-1\.jpg|set-banh-que-1\.jpg/);
   assert.match(homePage, /<strong>Tích điểm mỗi đơn hàng<\/strong>/);
 });
