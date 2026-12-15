@@ -26,8 +26,10 @@ test("customer home keeps category links and the points signup CTA while omittin
   );
 
   assert.ok(categoryNav);
-  assert.equal((categoryNav[1].match(/href="products\.html"/g) || []).length, 6);
+  assert.equal((categoryNav[1].match(/href="products\.html"/g) || []).length, 5);
   assert.match(categoryNav[1], />Set quà<\/a>/);
+  assert.match(categoryNav[1], />Văn phòng phẩm<\/a>/);
+  assert.doesNotMatch(categoryNav[1], /Rau củ|Thịt cá/);
   assert.doesNotMatch(homePage, /Bán chạy|Set quà tặng/);
   assert.doesNotMatch(homePage, /ca-chua-bi-1\.jpg|ao-thun-tron-1\.jpg|lavie-500-1\.jpg|giay-gat-1\.jpg|gao-st25-1\.jpg|set-tet-1\.jpg|set-banh-que-1\.jpg/);
   assert.match(homePage, /<strong>Tích điểm mỗi đơn hàng<\/strong>/);
