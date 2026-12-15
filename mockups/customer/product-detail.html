@@ -15,13 +15,11 @@
       <button type="button" class="chip on" data-pick="kind" data-kind="variant" aria-pressed="true">Áo (size, màu)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="pack" aria-pressed="false">Nước (gói hàng)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="weight" aria-pressed="false">Cà chua (hàng cân)</button>
-      <button type="button" class="chip" data-pick="kind" data-kind="set" aria-pressed="false">Set quà</button>
       <button type="button" class="chip" data-pick="kind" data-kind="gao" aria-pressed="false">Gạo ST25 (ảnh thật)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="giay" aria-pressed="false">Giày G2 (ảnh thật)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="ca" aria-pressed="false">Cá hồi (hết hàng)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="beef" aria-pressed="false">Ba chỉ bò (đông lạnh)</button>
       <button type="button" class="chip" data-pick="kind" data-kind="heo" aria-pressed="false">Ba chỉ heo (gói 500g)</button>
-      <button type="button" class="chip" data-pick="kind" data-kind="kit" aria-pressed="false">Set làm bánh (6 phiên bản)</button>
     </div>
   </div>
 
@@ -102,22 +100,6 @@
         <div class="notice warn small">Ảnh mẫu của người bán khác (ảnh 1 có chữ ký cửa hàng ở góc dưới), chỉ dùng để thử giao diện. Mô tả do tôi soạn, cần cửa hàng bổ sung xuất xứ và hạn dùng.</div>
       </div>
 
-      <!-- Set -->
-      <div data-kind-box="set" class="hidden stack">
-        <div>
-          <h2 style="font-size:1rem">Trong set gồm 4 món</h2>
-          <div class="card" style="padding:4px 14px">
-            <div class="cart-line"><div class="ph sm g6" aria-hidden="true">Trà</div><div class="grow">Trà Hoa Liên</div><span class="muted">x1</span></div>
-            <div class="cart-line"><div class="ph sm g2" aria-hidden="true">Kẹo</div><div class="grow">Kẹo dẻo 4 mùa</div><span class="muted">x1</span></div>
-            <div class="cart-line"><div class="ph sm g5" aria-hidden="true">Bánh</div><div class="grow">Bánh quy bơ nhập khẩu</div><span class="muted">x1</span></div>
-            <div class="cart-line"><div class="ph sm g4" aria-hidden="true">Nho</div><div class="grow">Nho khô KING</div><span class="muted">x1</span></div>
-          </div>
-          <div class="small" style="margin-top:8px"><strong>Kèm theo:</strong> túi đựng, khay, hoa trang trí.</div>
-          <div class="hint">Mua cả set, không chọn riêng từng món. Nếu một món hết hàng, set sẽ báo hết hàng.</div>
-        </div>
-        <div class="notice warn small">Ảnh mẫu của MAHA STORE (có chữ watermark), chỉ dùng để thử giao diện. Người bán ghi rõ không cho sao chép ảnh, và trong hộp thấy táo đỏ, trà Lotus, không khớp danh sách 4 món. Cần thay bằng ảnh set thật của cửa hàng trước khi mở bán.</div>
-      </div>
-
       <!-- Đóng khay cố định, đông lạnh -->
       <div data-kind-box="beef" class="hidden stack">
         <dl class="spec">
@@ -130,22 +112,6 @@
         </dl>
         <div class="notice small"><strong>Hàng đông lạnh.</strong> Rã đông tự nhiên trước khi chế biến. Không cấp đông lại sản phẩm đã rã đông.</div>
         <div class="notice warn small">Ảnh mẫu của Homefarm (có logo), chỉ dùng để thử giao diện. Ảnh 2 là bàn lẩu minh họa, có nhiều món không nằm trong khay (mì, rau, nấm, nước lẩu), bản thật cần ghi chú "hình minh họa". Hàng đông lạnh cần giao lạnh, cách giao chưa được chốt.</div>
-      </div>
-
-      <!-- Set có nhiều phiên bản, mỗi phiên bản một danh sách món và giá -->
-      <div data-kind-box="kit" class="hidden stack">
-        <div role="group" aria-labelledby="lbl-kit">
-          <label id="lbl-kit">Chọn phiên bản set</label>
-          <div class="row wrap" style="gap:8px"><button type="button" class="chip on" data-pick="kitver" data-ver="0" aria-pressed="true">Noel Giáng Sinh</button><button type="button" class="chip" data-pick="kitver" data-ver="1" aria-pressed="false">BigSize Cơ bản</button><button type="button" class="chip" data-pick="kitver" data-ver="2" aria-pressed="false">BigSize Quà tặng</button><button type="button" class="chip" data-pick="kitver" data-ver="3" aria-pressed="false">Size Đại</button><button type="button" class="chip" data-pick="kitver" data-ver="4" aria-pressed="false">Size Dài</button><button type="button" class="chip" data-pick="kitver" data-ver="5" aria-pressed="false">Size Ngắn</button></div>
-        </div>
-        <div>
-          <h2 style="font-size:1rem">Trong set gồm</h2>
-          <div class="card" id="kitList" style="padding:4px 14px"></div>
-          <div class="small" id="kitTools" style="margin-top:8px"></div>
-          <div class="small" id="kitGift" style="margin-top:4px"></div>
-          <div class="hint">Mua cả set, không chọn riêng từng món. Màu socola có thể thay đổi theo mùa nhưng luôn khác nhau.</div>
-        </div>
-        <div class="notice warn small">Ảnh mẫu của Bee Kitchen (có nhãn hiệu), chỉ dùng để thử giao diện, trông như ảnh dựng. Ảnh ghi 100 bánh que dài 7 cm, 5 màu socola, bảo quản 3 tháng; bài mô tả ghi khác (xem từng phiên bản, bảo quản 1 tháng). Cần cửa hàng xác nhận nội dung và hạn dùng thật.</div>
       </div>
 
       <!-- Gói cố định 500 g -->
@@ -246,10 +212,6 @@ var DATA = {
     desc:"<p><strong>Sneaker trắng basic, kiểu dáng thanh lịch, dễ phối đồ, dùng cho cả nam và nữ.</strong> Size 38 đến 43.</p><p><strong>Thân giày:</strong> da microfiber (da nhân tạo cao cấp), mềm, dẻo, đàn hồi tốt.</p><p><strong>Đế giày:</strong> cao su đúc nguyên khối, khâu đế chắc chắn, có họa tiết chống trơn trượt.</p>",
     more:"<p><strong>Bảng size tham khảo</strong> (chiều dài bàn chân)</p><table><thead><tr><th>Size</th><th class=\"num\">Chiều dài chân (cm)</th></tr></thead><tbody><tr><td>38</td><td class=\"num\">23,5 - 24,0</td></tr><tr><td>39</td><td class=\"num\">24,5 - 25,0</td></tr><tr><td>40</td><td class=\"num\">25,0 - 25,5</td></tr><tr><td>41</td><td class=\"num\">25,5 - 26,0</td></tr><tr><td>42</td><td class=\"num\">26,5 - 27,0</td></tr><tr><td>43</td><td class=\"num\">26,5 - 27,5</td></tr></tbody></table><p class=\"small muted\" style=\"margin-top:8px\">Nếu phân vân giữa hai size, hãy gọi cửa hàng để được tư vấn.</p><p><strong>Bảo quản:</strong> lau sạch và cất gọn sau khi dùng, hạn chế tiếp xúc nước, để nơi khô ráo thoáng mát, tránh nắng.</p>",
     badges:'<span class="badge">Size 38-43</span><span class="badge green">Còn hàng</span>',cta:" · 450.000đ",gallery:["giay-gat-1.jpg","giay-gat-2.jpg","giay-gat-3.webp"],galleryAlt:["Đôi giày thể thao G2 Gat Shoe màu trắng be, đế nâu","Chú thích chất liệu và đế giày","Chi tiết thân giày và logo thêu sau gót"]},
-  kit: {name:"Set làm bánh quy que Pepero trang trí socola (Nhà Bee)",price:"159.000đ",old:"",note:"Giá mẫu của từng phiên bản, chưa phải giá bán thật. Bộ nguyên liệu tự làm, kèm hướng dẫn.",cat:"Set quà",img:"",g:"g2",
-    desc:"<p><strong>Bộ nguyên liệu tự làm bánh quy que (Pepero) trang trí socola</strong>, có đầy đủ nguyên liệu, dụng cụ và hướng dẫn. Dùng để làm bánh tặng người thân, bạn bè vào dịp Giáng sinh, Valentine, Trung thu, Tết.</p><p>Bánh que rất giòn nên có thể bị gãy khi vận chuyển; có thể dùng socola để gắn các mảnh gãy lại.</p>",
-    more:"<p><strong>Bảo quản:</strong> set chưa làm: để kín, nơi mát, khô ráo. Thành phẩm: để hộp kín, nơi mát, khô ráo (có thể để ngăn mát). <span class=\"muted\">(Cửa hàng xác nhận hạn dùng.)</span></p>",
-    badges:'<span class="badge yellow">6 phiên bản</span><span class="badge green">Còn hàng</span>',cta:" \u00b7 159.000đ",gallery:["set-banh-que-1.jpg","set-banh-que-2.jpg"],galleryAlt:["Set nguyên liệu Pepero Christmas và các que bánh đã trang trí","Nội dung set và các kiểu trang trí có thể làm"]},
   heo: {name:"Ba chỉ heo nhập khẩu có da dày 1,8 cm gói 500g",price:"89.000đ",old:"",note:"Giá mẫu, chưa phải giá bán thật. Bán theo gói, không cân lại.",cat:"Danh mục đã ngừng",img:"",g:"g2",
     desc:"<p><strong>Ba chỉ heo (rút sườn) nhập khẩu từ Nga, có da, cắt dày 1,8 cm, đóng gói 500 g.</strong> Đây là phần thịt ở tảng bụng heo, đã lọc bỏ xương sườn, chỉ còn phần sụn mềm. Khi cắt ngang thấy thịt nạc và mỡ xen kẽ thành nhiều lớp.</p><p><strong>Gợi ý món:</strong> luộc, nướng, kho, xào, chiên.</p>",
     more:"<p><strong>Quy cách:</strong> gói 500 g, đóng hút chân không. Hạn dùng 6 tháng.</p><p><strong>Bảo quản:</strong> <span class=\"muted\">(cửa hàng bổ sung nhiệt độ bảo quản và hạn dùng sau khi mở gói)</span></p>",
@@ -262,10 +224,6 @@ var DATA = {
     desc:"<p><strong>Cá hồi tươi nhập khẩu, đã làm sạch và lạng thành từng miếng fillet.</strong> Bán theo cân. Theo thông tin nhà cung cấp, cá nhập từ Na Uy và Úc.</p><p>Dùng cho nhiều món như áp chảo, nướng, sốt hoặc nấu cháo.</p>",
     more:"<p><strong>Cách tính tiền:</strong> bạn chọn khối lượng dự kiến, cửa hàng cân thực tế khi soạn hàng và tính tiền theo số cân thật.</p><p><strong>Bảo quản:</strong> giữ lạnh và dùng sớm sau khi nhận. <span class=\"muted\">(Cửa hàng bổ sung nhiệt độ bảo quản và hạn dùng.)</span></p>",
     badges:'<span class="badge green">Hàng cân</span><span class="badge red">Hết hàng</span>',cta:"",gallery:["ca-hoi-1.jpg","ca-hoi-2.jpg","ca-hoi-3.jpg"],galleryAlt:["Cận cảnh miếng cá hồi fillet","Cá hồi cắt lát xếp trong khay","Cá hồi fillet kèm món ăn"]},
-  set: {name:"Hộp quà Tết 2027 set 4 món (có túi đựng)",price:"390.000đ",old:"",note:"Giá mẫu, chưa phải giá bán thật. Set 4 món, kèm túi đựng, khay, hoa trang trí.",cat:"Set quà",img:"Set",g:"g6",
-    desc:"<p><strong>Hộp quà Tết 2027, set 4 món, có túi đựng.</strong> Dùng để biếu người thân, khách hàng, đối tác dịp lễ Tết.</p><dl class=\"spec\"><dt>Gồm</dt><dd>Trà Hoa Liên, kẹo dẻo 4 mùa, bánh quy bơ nhập khẩu, nho khô KING</dd><dt>Kèm theo</dt><dd>Túi đựng, khay, hoa trang trí</dd><dt>Kiểu hộp</dt><dd>Màu xanh, khay ren</dd></dl>",
-    more:"<p><strong>Hạn dùng:</strong> <span class=\"muted\">(cửa hàng bổ sung: theo món sớm hết hạn nhất trong set)</span></p><p><strong>Bảo quản:</strong> nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. <span class=\"muted\">(Cửa hàng xác nhận theo từng món.)</span></p>",
-    badges:'<span class="badge yellow">Set 4 món</span><span class="badge green">Còn hàng</span>',cta:" · 390.000đ",gallery:["set-tet-1.jpg","set-tet-2.jpg"],galleryAlt:["Hộp quà Tết xanh có túi đựng, khay ren và hoa trang trí","Hộp quà Tết xếp 4 hộp trong khay ren, kèm túi đựng"]},
 };
 document.querySelectorAll("[data-kind]").forEach(function (c) { c.addEventListener("click", function () {
   var k = c.getAttribute("data-kind"), d = DATA[k];
@@ -302,31 +260,7 @@ track.addEventListener("scroll", function () {
   dots.forEach(function (b, j) { if (j === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
 });
 document.querySelectorAll('[data-pick="color"]').forEach(function (s) { s.addEventListener("click", function () { colorName.textContent = s.getAttribute("aria-label").replace("Màu ", ""); }); });
-// Set làm bánh: mỗi phiên bản có danh sách món, dụng cụ và giá riêng (giá là giá mẫu)
-var KIT = [
-  {price:"159.000đ", items:["Bánh quy que dài 10x0,5 cm: 30 chiếc","Bánh quy que ngắn 7x0,5 cm: 50 chiếc","Bánh quy Oreo mini: 1 túi","Socola 4 màu: đen, trắng, đỏ, xanh lá","Topping 4 loại: 2 loại kẹo Noel, vụn dừa, cơm dừa"], tools:"Giấy nến, 4 túi bắt kem, 10 túi dán mép 10x10 cm Noel, 5 túi kèm tag Noel", gift:""},
-  {price:"249.000đ", items:["Bánh quy que đại 10x1 cm: 10 chiếc","Bánh quy que dài 10x0,5 cm: 30 chiếc","Bánh quy que ngắn 7x0,5 cm: 50 chiếc","Bánh quy gấu: 30 g","Socola 6 màu: đen, trắng, đỏ, hồng, vàng, xanh","Topping 5 loại: 3 loại kẹo, vụn oreo, vụn dừa"], tools:"Giấy nến, 6 túi bắt kem, 20 túi dán mép 7x10 cm, 30 túi dán mép 8x18 cm", gift:""},
-  {price:"329.000đ", items:["Bánh quy que đại 10x1 cm: 10 chiếc","Bánh quy que dài 10x0,5 cm: 30 chiếc","Bánh quy que ngắn 7x0,5 cm: 50 chiếc","Bánh quy gấu: 30 g","Socola 6 màu: đen, trắng, đỏ, hồng, vàng, xanh","Topping 5 loại: 3 loại kẹo, vụn oreo, vụn dừa"], tools:"Giấy nến, 6 túi bắt kem, 20 túi dán mép 7x10 cm, 30 túi dán mép 8x18 cm", gift:"1 khuôn tạo charm socola trang trí, 12 sticker tròn, túi quà 16x14x8 cm kèm thiệp"},
-  {price:"119.000đ", items:["Bánh quy que đại 10x1 cm: 10 chiếc","Socola 5 màu: đen, trắng, đỏ, vàng, xanh","Topping trang trí: 3 loại kẹo"], tools:"Giấy nến, 5 túi bắt kem, 5 túi dán mép 8x18 cm", gift:""},
-  {price:"139.000đ", items:["Bánh quy que dài 10x0,5 cm: 30 chiếc","Socola 5 màu: đen, trắng, đỏ, vàng, xanh","Topping trang trí: 3 loại kẹo"], tools:"Giấy nến, 5 túi bắt kem, 20 túi dán mép 8x18 cm", gift:""},
-  {price:"149.000đ", items:["Bánh quy que ngắn 7x0,5 cm: 50 chiếc","Socola 5 màu: đen, trắng, đỏ, vàng, xanh","Topping trang trí: 3 loại kẹo"], tools:"Giấy nến, 5 túi bắt kem, 20 túi dán mép 7x10 cm", gift:""}
-];
-function renderKit(i) {
-  var k = KIT[i];
-  document.getElementById("kitList").innerHTML = k.items.map(function (t) { return '<div class="cart-line" style="padding:10px 0"><div class="grow">' + t + '</div></div>'; }).join("");
-  document.getElementById("kitTools").innerHTML = "<strong>Dụng cụ tặng kèm:</strong> " + k.tools + ".";
-  document.getElementById("kitGift").innerHTML = k.gift ? "<strong>Quà tặng:</strong> " + k.gift + "." : "";
-}
-function showKit(i) {
-  renderKit(i);
-  document.getElementById("pprice").textContent = KIT[i].price;
-  var cp = document.getElementById("ctaPrice"); if (cp) cp.textContent = " \u00b7 " + KIT[i].price;
-}
-function selectedVer() { var b = document.querySelector('[data-ver][aria-pressed="true"]'); return b ? +b.getAttribute("data-ver") : 0; }
-document.querySelector('[data-kind="kit"]').addEventListener("click", function () { showKit(selectedVer()); });
-document.querySelectorAll("[data-ver]").forEach(function (c) { c.addEventListener("click", function () { showKit(+c.getAttribute("data-ver")); }); });
-renderKit(0);
-// Mở thẳng một kiểu sản phẩm bằng #variant, #pack, #weight, #set, #gao, #giay, #ca, #beef, #heo, #kit (đặt cuối để mọi biến đã sẵn sàng)
+// Mở thẳng một kiểu sản phẩm bằng #variant, #pack, #weight, #gao, #giay, #ca, #beef, #heo (đặt cuối để mọi biến đã sẵn sàng)
 if (location.hash) { var k0 = document.querySelector('[data-kind="' + location.hash.slice(1) + '"]'); if (k0) k0.click(); }
 </script>
 </body>

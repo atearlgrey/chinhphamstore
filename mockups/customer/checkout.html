@@ -40,7 +40,7 @@
       </div>
 
       <div class="card" id="loginHint">
-        <div class="row wrap"><div class="grow"><strong>Bạn có tài khoản?</strong><div class="muted small">Đăng nhập để dùng điểm và xem lại đơn. Hoặc cứ đặt hàng bên dưới, không cần đăng ký.</div></div><a class="btn ghost sm" href="login.html">Đăng nhập</a></div>
+        <div class="row wrap"><div class="grow"><strong>Bạn có tài khoản?</strong><div class="muted small">Đăng nhập để xem lại đơn. Hoặc cứ đặt hàng bên dưới, không cần đăng ký.</div></div><a class="btn ghost sm" href="login.html">Đăng nhập</a></div>
       </div>
 
       <section class="card" aria-labelledby="h1">
@@ -61,12 +61,6 @@
           <label class="opt on" data-pick="pay"><input type="radio" name="pay" checked><span class="grow"><strong>Thanh toán khi nhận hàng (COD)</strong><br><span class="muted small">Trả tiền mặt cho người giao. Đơn có hàng cân tính theo số cân thực tế.</span></span></label>
           <label class="opt" data-pick="pay"><input type="radio" name="pay"><span class="grow"><strong>Chuyển khoản online (QR)</strong> <span class="badge blue">Giai đoạn 2</span><br><span class="muted small">Quét mã QR để chuyển khoản. Đơn có hàng cân: cửa hàng gửi mã QR đúng số tiền sau khi cân.</span></span></label>
         </div>
-      </section>
-
-      <section class="card" id="pointBox" hidden aria-labelledby="h3">
-        <div class="step-h"><span class="n" aria-hidden="true">3</span><h2 id="h3">Dùng điểm tích lũy <span class="badge yellow">Giai đoạn 3</span></h2></div>
-        <div>Bạn có <strong>1.250 điểm</strong> (tương đương 1.250.000đ).</div>
-        <label class="check" style="margin-top:6px"><input type="checkbox"> Dùng 200 điểm, giảm 200.000đ (tối đa 50% giá trị đơn)</label>
       </section>
 
       <div class="card" id="consentCard">
@@ -106,9 +100,9 @@ function setErr(on) {
   p.setAttribute("aria-describedby", on ? "p-hint p-err" : "p-hint");
   if (on) errSummary.focus();
 }
-document.getElementById("m-guest").onclick = function () { loginHint.hidden = false; pointBox.hidden = true; setErr(false); };
-document.getElementById("m-acc").onclick = function () { loginHint.hidden = true; pointBox.hidden = false; setErr(false); };
-document.getElementById("m-err").onclick = function () { loginHint.hidden = false; pointBox.hidden = true; setErr(true); };
+document.getElementById("m-guest").onclick = function () { loginHint.hidden = false; setErr(false); };
+document.getElementById("m-acc").onclick = function () { loginHint.hidden = true; setErr(false); };
+document.getElementById("m-err").onclick = function () { loginHint.hidden = false; setErr(true); };
 </script>
 </body>
 </html>

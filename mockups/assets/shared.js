@@ -75,7 +75,7 @@
       '</div></header>' +
       '<nav class="c-nav-desktop" aria-label="Danh mục"><div class="in">' +
       '<a href="products.html">Tất cả sản phẩm</a><a href="products.html">Văn phòng phẩm</a><a href="products.html">Quần áo</a>' +
-      '<a href="products.html">Giày dép</a><a href="products.html">Set quà</a></div></nav>';
+      '<a href="products.html">Giày dép</a></div></nav>';
   }
   var cf = document.getElementById("c-footer");
   if (cf) {
