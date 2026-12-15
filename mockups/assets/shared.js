@@ -71,10 +71,10 @@
       '<a class="icon-btn hide-m" href="login.html">' + ic("user") + '<span class="label">Đăng nhập</span></a>' +
       '</div>' +
       '<form class="c-search" role="search" onsubmit="location.href=\'products.html\';return false">' + ic("search") +
-      '<label class="sr-only" for="q">Tìm sản phẩm</label><input id="q" type="search" placeholder="Tìm rau, thịt, áo, giày..." autocomplete="off"></form>' +
+      '<label class="sr-only" for="q">Tìm sản phẩm</label><input id="q" type="search" placeholder="Tìm vở, bút, áo, giày..." autocomplete="off"></form>' +
       '</div></header>' +
       '<nav class="c-nav-desktop" aria-label="Danh mục"><div class="in">' +
-      '<a href="products.html">Tất cả sản phẩm</a><a href="products.html">Thực phẩm</a><a href="products.html">Quần áo</a>' +
+      '<a href="products.html">Tất cả sản phẩm</a><a href="products.html">Văn phòng phẩm</a><a href="products.html">Quần áo</a>' +
       '<a href="products.html">Giày dép</a><a href="products.html">Set quà</a></div></nav>';
   }
   var cf = document.getElementById("c-footer");
