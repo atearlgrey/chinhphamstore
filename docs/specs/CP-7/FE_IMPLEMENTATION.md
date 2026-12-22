@@ -14,9 +14,9 @@ Customer home `mockups/customer/home.html` mounts `#c-footer` and loads `mockups
 
 ## Commands and results
 
-- `node --test tests/*.test.js` — blocked; the command exits 127 because Node.js is not installed (`node: command not found`).
-- Production build / lint — not available. This repository is a static HTML prototype and has no `package.json`, `angular.json`, or configured build/lint command.
-- FE-1 and its regression test are present on the branch. This implementation step verified the existing files and updated this report; no further product code changes were needed.
+- `/opt/workhub/tools/toolchains/node-22-default-e2e657be612a/bin/node --test tests/*.test.js` — passed (7 tests, 0 failures), including AC-1.
+- Production build / lint — not applicable and no configured command exists. The repository is a static HTML prototype and has no `package.json` or `angular.json`.
+- FE-1 and its AC-1 regression test are present on the branch. The test verifies the hotline number, absence of the old placeholder, and preservation of address and working hours.
 
 ## API mismatches
 
@@ -24,4 +24,4 @@ None. CP-7 has no API contract or endpoint.
 
 ## Remaining risks
 
-The footer assertion and full Node test suite could not be executed in this environment because Node.js is unavailable. A production Angular build does not apply to this static prototype. The source and test changes are in place, but platform checks that require a passing test run may remain unmet until Node.js is available.
+No product behavior risks identified. A production Angular build cannot be run because this repository contains only the static HTML prototype and has no Angular build configuration.
