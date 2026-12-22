@@ -14,9 +14,9 @@ Customer home `mockups/customer/home.html` mounts `#c-footer` and loads `mockups
 
 ## Commands and results
 
-- `node --test tests/*.test.js` — unable to run: `node` is not installed in this environment.
-- Production build — not available: this is a static HTML prototype with no `package.json`, `angular.json`, or Angular build configuration.
-- Git working tree was clean at review time. Current commit `514c591` contains the FE-1 change and test update.
+- `node --test tests/*.test.js` — could not run because Node.js is not installed (`node: command not found`).
+- Production build / lint — not available: this repository is a static HTML prototype and has no `package.json`, `angular.json`, or configured build/lint command.
+- No source changes were needed on this retry: FE-1 and its regression test are already present on the branch. The current working tree was clean before this report update.
 
 ## API mismatches
 
@@ -24,4 +24,4 @@ None. CP-7 has no API contract or endpoint.
 
 ## Remaining risks
 
-Automated tests and a production build could not be executed because the environment has no Node.js runtime and the repository has no Angular build setup. The repository uses Node's built-in `node:test` test files, so the footer test should be run where Node.js is available.
+The footer assertion and full Node test suite could not be executed in this environment because Node.js is unavailable. A production Angular build does not apply to this static prototype.
